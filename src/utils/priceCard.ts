@@ -1,6 +1,7 @@
 import { CrowdPriceReport, DhakaAreaId, Language, Product } from '../types';
 import { formatDecimal, formatNumber, formatTaka } from './i18n';
 import { getLocalBazarRange, getLowestOnlineOffer } from './optimizer';
+import { SITE_HOST } from './seo';
 
 /**
  * "আজকের দর কার্ড" — the shareable price card.
@@ -399,7 +400,7 @@ export function renderPriceCard(
 
   ctx.fillStyle = COLORS.emeraldDark;
   ctx.font = `700 26px ${CARD_FONT}`;
-  ctx.fillText('damkoto.com', 48, FOOTER_Y + 8);
+  ctx.fillText(SITE_HOST, 48, FOOTER_Y + 8);
 
   ctx.textAlign = 'right';
   ctx.fillStyle = COLORS.body;

@@ -14,6 +14,7 @@ import {
   priceCardFileName,
   renderPriceCard,
 } from '../utils/priceCard';
+import { SITE_ORIGIN } from '../utils/seo';
 
 interface PriceCardModalProps {
   product: Product | null;
@@ -186,7 +187,7 @@ export function PriceCardModal({
             lang === 'bn'
               ? `${product.nameBn} — আজকের দাম যাচাই করুন`
               : `${product.nameEn} — check today's price`,
-          url: 'https://damkoto.com',
+          url: SITE_ORIGIN,
         });
         setShared(true);
         return;
@@ -197,9 +198,9 @@ export function PriceCardModal({
         title: lang === 'bn' ? 'আজকের দর কার্ড' : "Today's Price Card",
         text:
           lang === 'bn'
-            ? `${product.nameBn} (${product.packLabelBn}) — আজকের দাম যাচাই করুন: https://damkoto.com`
-            : `${product.nameEn} (${product.packLabelEn}) — check today's price: https://damkoto.com`,
-        url: 'https://damkoto.com',
+            ? `${product.nameBn} (${product.packLabelBn}) — আজকের দাম যাচাই করুন: ${SITE_ORIGIN}`
+            : `${product.nameEn} (${product.packLabelEn}) — check today's price: ${SITE_ORIGIN}`,
+        url: SITE_ORIGIN,
       });
       setShared(true);
     } catch (err) {

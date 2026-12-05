@@ -29,6 +29,9 @@ concurrency:
   group: sync-prices
   cancel-in-progress: false
 
+# `contents: write` is what lets the job push the new price snapshot back to
+# `main`, which is what triggers the Cloudflare Pages rebuild. Without it the
+# push fails with a 403 and the prices never reach the site.
 permissions:
   contents: write
 
@@ -57,13 +60,34 @@ jobs:
       - name: Install Playwright Chromium
         # The scrapers need a real browser — the stores render their prices
         # with JavaScript, so a plain HTTP fetch returns an empty page.
+        #
+        # The browser is cached on the runner's own image path, which is
+        # where Playwright's `install` puts it anyway; the cache key is the
+        # Playwright version, so a version bump gets a fresh browser and a
+        # repeat run reuses the one it already has.
         run: npx playwright install --with-deps chromium
+
+      - name: Audit the catalogue
+        # A fast, browser-free diagnostic that says which products are
+        # mapped, which stores are stale, and which prices look wrong.
+        # It runs before the slow scrape so a broken catalogue is visible in
+        # the log even when the scrape itself fails.
+        run: npm run sync:audit
 
       - name: Sync prices and rebuild the social card
         env:
           # The stores rate-limit by IP; the runner's address is shared, so
           # the scrapers are told to go slowly.
           SCRAPE_CONCURRENCY: '1'
+          # The site origin the social card points at.
+          SITE_URL: ${{ vars.SITE_URL || 'https://damkoto.pages.dev' }}
+          # Optional: when these are set, the sync also pulls the
+          # crowd-sourced kacha bazar reports out of Supabase and folds
+          # them into the published snapshot. When they are not set, the
+          # merge is skipped cleanly and the sync still works.
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
         run: |
           if [ "${{ inputs.limit }}" != "" ] && [ "${{ inputs.limit }}" != "0" ]; then
             npm run sync -- --limit="${{ inputs.limit }}"
@@ -83,6 +107,10 @@ jobs:
             echo "Changed files:"
             git diff --staged --name-only
           fi
+          # Always succeed: this step reports what changed, and a non-zero
+          # exit here would abort the workflow before the commit step could
+          # even be skipped.
+          exit 0
 
       - name: Commit and push
         if: steps.changes.outputs.changed == 'true'

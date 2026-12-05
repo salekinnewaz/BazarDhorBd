@@ -4,8 +4,27 @@ dist/
 coverage/
 .DS_Store
 *.log
-.env*
+
+# Secrets. `.env.example` is the documented template and stays tracked, so
+# the negation has to come after the ignore rule.
+.env
+.env.*
 !.env.example
+
+# Temporary debug files from a local investigation.
+*.tmp
+*.temp
+*.orig
+*.rej
+*.bak
+__probe.*
+__verify.*
+__test.*
+__scratch.*
+server/__*.ts
+scripts/__*.ts
+scratch/
+tmp/
 
 # The live price snapshot and the social card ARE tracked: the SEO
 # pre-renderer reads `public/data/prices.json` at build time, and the

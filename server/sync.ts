@@ -18,6 +18,7 @@ import { scrapeChaldal } from './scrapers/chaldal';
 import { scrapeMeenaBazar } from './scrapers/meenabazar';
 import { scrapeShwapno } from './scrapers/shwapno';
 import { scrapeTcb, toPackRange, refreshLabelRate } from './scrapers/tcb';
+import { mergeCrowdReportsInto } from './supabase-reports';
 import { Product, StoreId, SyncSummary, UrlMap } from './types';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -469,6 +470,16 @@ export async function runSync(options: SyncOptions = {}): Promise<SyncSummary> {
 
   if (!options.dryRun) {
     const snapshot = getSnapshot();
+
+    // Fold in the crowd-sourced kacha bazar prices, if a database is
+    // configured. This is what makes a report submitted by a shopper reach
+    // everyone else: it lands in the shared table, and the next sync brings
+    // it into the static snapshot the site is served from.
+    //
+    // It runs before the snapshot is published so the merged prices are in
+    // the file that gets committed. Without the env vars it does nothing.
+    await mergeCrowdReportsInto(snapshot.products);
+
     snapshot.lastSyncAt = new Date().toISOString();
     persist();
     publishPublicSnapshot();

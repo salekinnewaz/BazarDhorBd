@@ -1,5 +1,10 @@
 import { INITIAL_CROWD_REPORTS, INITIAL_PRODUCTS } from '../data/products';
 import { CrowdPriceReport, DhakaAreaId, Product } from '../types';
+import {
+  getSupabaseClient,
+  REPORTS_TABLE,
+  SupabaseReportRow,
+} from './supabase';
 
 /** The area a report can belong to — matches `CrowdPriceReport['areaId']`. */
 type ReportAreaId = CrowdPriceReport['areaId'];
@@ -140,13 +145,26 @@ export interface SubmitReportResult {
   flagReason?: string;
   /** True when the report was persisted locally because the backend was offline. */
   storedLocally: boolean;
+  /** Where the report actually landed. */
+  destination: 'backend' | 'supabase' | 'local';
 }
 
 /**
- * Submit a kacha bazar report to the local backend.
+ * Submit a kacha bazar report.
  *
- * If the backend is unreachable the report is written to `localStorage` so the
- * user's data is never lost, and it is flagged as locally stored.
+ * The report travels down a chain, and each step is a strictly better
+ * place for it to be than the next:
+ *
+ *   1. The local backend (`POST /api/reports`) — in local development, where
+ *      the Express server is running and can validate and persist it.
+ *   2. Supabase — on the deployed site, where there is no backend but there
+ *      is a shared table. This is what makes a report from one visitor
+ *      visible to the next sync.
+ *   3. `localStorage` — the last resort, so a report is never lost when the
+ *      shopper is offline or the network is down.
+ *
+ * A validation error from a server is surfaced rather than silently
+ * downgraded — a rejected price should tell the shopper it was rejected.
  */
 export async function submitReport(
   input: SubmitReportInput,
@@ -165,6 +183,7 @@ export async function submitReport(
         flagged: Boolean(data.flagged),
         flagReason: data.flagReason,
         storedLocally: false,
+        destination: 'backend',
       };
     }
 
@@ -177,7 +196,11 @@ export async function submitReport(
       throw err;
     }
 
-    // Backend offline — persist to localStorage instead.
+    // No local backend — try the shared table.
+    const supabaseResult = await submitToSupabase(input);
+    if (supabaseResult) return supabaseResult;
+
+    // Neither reachable — persist to localStorage instead.
     const localReport: CrowdPriceReport = {
       id: `rep-${Date.now()}-local`,
       productId: input.productId,
@@ -200,9 +223,72 @@ export async function submitReport(
       report: localReport,
       flagged: true,
       flagReason:
-        'Saved on this device only — the local backend is offline, so it is not yet synced to the shared store.',
+        'Saved on this device only — no server was reachable, so it is not yet synced to the shared store.',
       storedLocally: true,
+      destination: 'local',
     };
+  }
+}
+
+/**
+ * Write a report to the shared Supabase table.
+ *
+ * Returns `null` when Supabase is not configured or the insert fails, so
+ * the caller can fall through to `localStorage` rather than losing the
+ * report.
+ */
+async function submitToSupabase(
+  input: SubmitReportInput,
+): Promise<SubmitReportResult | null> {
+  const client = await getSupabaseClient();
+  if (!client) return null;
+
+  try {
+    const { data, error } = await client
+      .from(REPORTS_TABLE)
+      .insert({
+        product_id: input.productId,
+        area: input.areaId,
+        bazar_name: input.bazarNameEn || input.bazarNameBn,
+        price: Math.round(input.price),
+        note: input.note ?? null,
+      })
+      .select('id, product_id, area, bazar_name, price, note, created_at')
+      .single();
+
+    if (error) {
+      console.warn('[reports] Supabase insert failed:', error.message);
+      return null;
+    }
+
+    const row = data as SupabaseReportRow;
+    const report: CrowdPriceReport = {
+      id: row.id,
+      productId: row.product_id,
+      areaId: row.area as ReportAreaId,
+      bazarNameEn: row.bazar_name ?? input.bazarNameEn,
+      bazarNameBn: input.bazarNameBn,
+      price: Number(row.price),
+      unitLabelBn: input.unitLabelBn,
+      unitLabelEn: input.unitLabelEn,
+      note: row.note ?? undefined,
+      reporterName: input.reporterName,
+      createdAt: row.created_at,
+      verified: false,
+    };
+
+    return {
+      report,
+      flagged: false,
+      storedLocally: false,
+      destination: 'supabase',
+    };
+  } catch (err) {
+    console.warn(
+      '[reports] Supabase insert threw:',
+      (err as Error).message,
+    );
+    return null;
   }
 }
 

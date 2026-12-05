@@ -4,9 +4,25 @@
 # and friends. Cloudflare Pages serves a real file whenever one exists, so
 # those routes need no rule at all. This file only handles the paths that
 # do NOT have a file behind them.
+#
+# The catch-all at the bottom therefore cannot override the pre-rendered
+# pages, `/data/*`, or `/sitemap.xml`: Pages resolves a real file before it
+# ever reaches a rewrite rule. The explicit rules below only make that
+# guarantee visible — and they protect the routes that a rewrite *would*
+# otherwise swallow.
 
-# The API is served by the backend, not by Pages.
+# The API is served by the Express backend, not by Pages. On the .pages.dev
+# domain there is no backend to proxy to, so this rule is commented out by
+# default — uncomment it once the API lives on the same host.
 /api/*  https://damkoto.com/api/:splat  200
+
+# These must never be rewritten to the app shell — they are fetched by the
+# crawler and by the service worker as files.
+/data/*  /data/:splat  200
+/sitemap.xml  /sitemap.xml  200
+/robots.txt  /robots.txt  200
+/sw.js  /sw.js  200
+/manifest.webmanifest  /manifest.webmanifest  200
 
 # Everything else falls back to the app shell, which reads the path and
 # renders the matching route. The pre-rendered files win over this rule

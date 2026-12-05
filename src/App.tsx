@@ -163,14 +163,15 @@ export default function App() {
         setCatalog(result.products);
         setSyncMeta(result.syncMeta);
         setLastSyncAt(result.lastSyncAt);
-        // Merge any locally-stored reports that the backend does not know about.
-        if (result.reports.length > 0) {
-          setCrowdReports((prev) => {
-            const known = new Set(result.reports.map((r) => r.id));
-            const localOnly = prev.filter((r) => !known.has(r.id));
-            return [...result.reports, ...localOnly];
-          });
-        }
+        // Merge any locally-stored reports that the backend does not know
+        // about. This runs even when the snapshot carries no reports at all
+        // — otherwise the shopper's own submissions would vanish on reload
+        // until the next sync picked them up.
+        setCrowdReports((prev) => {
+          const known = new Set(result.reports.map((r) => r.id));
+          const localOnly = prev.filter((r) => !known.has(r.id));
+          return [...result.reports, ...localOnly];
+        });
       })
       .catch(() => undefined);
     return () => {

@@ -32,6 +32,7 @@ also run them separately:
 | `npm run dev:all` | Both of the above together |
 | `npm run sync` | Full Playwright sync across every mapped product |
 | `npm run sync:test` | Quick sync of the first 5 products |
+| `npm run sync:audit` | Fast diagnostic: URL coverage, stale stores, TCB gaps, outliers |
 | `npm run build` | Production build into `dist/` + static SEO pre-render |
 | `npm run build:seo` | Re-run only the static SEO pre-renderer |
 | `npm run card:daily` | Regenerate the social share card PNG |
@@ -50,6 +51,7 @@ src/                    React frontend (Vite)
   data/                 Bundled seed catalog — the source of truth on first boot
   services/
     marketService.ts    Data access layer: backend → static snapshot → seed
+    supabase.ts         Lazily-loaded Supabase client for crowd reports
   components/           UI (comparison modal, TCB dashboard, cart, reports)
   components/
     FaqAccordion.tsx    Bangla + Banglish FAQ, generated from live prices
@@ -65,6 +67,8 @@ server/                 Local Node backend (Express, port 3001)
   index.ts              REST API
   db.ts                 Persistent JSON store with atomic writes
   sync.ts               Sync engine + CLI
+  audit-sync.ts         Fast diagnostic: URL coverage, stale stores, outliers
+  supabase-reports.ts   Pulls crowd reports and merges them into the snapshot
   generate-daily-card.ts  Renders the social share card from the snapshot
   url-map.json          Product ID → store URLs + TCB keywords
   scrapers/
@@ -83,6 +87,11 @@ public/
   cards/today-bazar-dor.png  The daily social card (tracked)
   sw.js                 Service worker: network-first data, cache-first assets
   manifest.webmanifest  PWA manifest
+  _headers              Cloudflare Pages cache and security headers
+  _redirects            Cloudflare Pages SPA fallback
+
+supabase/
+  schema.sql            The kacha_bazar_reports table, index and RLS policies
   _redirects            Cloudflare Pages SPA fallback
 ```
 
@@ -146,6 +155,70 @@ shopper knows they are looking at the last saved snapshot.
 The whole pipeline costs nothing: GitHub Actions on the free tier plus a
 static host. A failed sync opens an issue instead of failing silently; the
 site keeps serving the last good snapshot either way.
+
+---
+
+## Deploying to Cloudflare Pages
+
+The site is a pure static build — there is no server to run.
+
+| Setting | Value |
+|---|---|
+| Build command | `npm run build` |
+| Output directory | `dist` |
+| Node version | 20 |
+| `SITE_URL` | your origin, e.g. `https://damkoto.pages.dev` |
+
+The build needs no browser. `vite build` only bundles `src/`, and the
+pre-renderer is a plain Node script — so `PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1`
+builds cleanly in a CI container with no Chromium installed.
+
+`SITE_URL` is what makes the origin swappable: set it to the `.pages.dev`
+host to launch, change it to a custom domain later and rebuild. The
+canonical URLs, the Open Graph tags, the sitemap and the social card all
+follow it. It falls back to `VITE_SITE_URL`, then to the browser's own
+origin, then to `https://damkoto.pages.dev`.
+
+`public/_headers` sets the cache rules — immutable for fingerprinted assets,
+five minutes with revalidation for the prices and the card, and `no-cache`
+for the service worker so it can never go stale. `public/_redirects` falls
+back unknown paths to the app shell; the pre-rendered pages are real files,
+so Pages serves them directly and the rewrite never touches them.
+
+---
+
+## Crowd-sourced kacha bazar reports (optional)
+
+A shopper can report the price they paid. Those reports normally land in
+the local backend, but on the deployed site there is no backend — so
+Supabase is the shared store, and the nightly sync folds it back into the
+static snapshot.
+
+1. Create a project at supabase.com.
+2. Run `supabase/schema.sql` in the SQL editor.
+3. Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` (browser) and
+   `SUPABASE_URL` + `SUPABASE_ANON_KEY` (GitHub Actions secrets).
+
+The anon key is a public key by design — the RLS policies in the schema are
+what protect the data: anyone may insert a report, anyone may read the last
+14 days, and nobody may update or delete. A report cannot be edited because
+a claim about a moment in time that can be changed in place is not
+falsifiable.
+
+A submission travels down a chain, each step a better place for it than the
+next: the local backend (in development), then Supabase, then
+`localStorage` — so a report is never lost, even with no network.
+
+Page loads stay static: prices come from `/data/prices.json`, so a visitor
+costs zero Supabase egress. The Supabase client is loaded lazily, only when
+a report is actually submitted.
+
+The sync merges the last seven days of reports into each area's price
+range, discarding anything more than ±60% from the median — one shopper's
+typo must not move a whole market's price.
+
+Without the env vars, everything above is skipped cleanly and the site works
+exactly as before.
 
 ---
 

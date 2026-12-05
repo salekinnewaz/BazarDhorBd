@@ -11,12 +11,40 @@
  * page from disagreeing about what a page is called.
  */
 
-/** The public origin. Overridable so staging and preview builds can differ. */
+/**
+ * The public origin. Overridable so staging and preview builds can differ.
+ *
+ * The precedence is deliberate:
+ *
+ *   1. `SITE_URL` / `VITE_SITE_URL` — set at build time. This is what lets
+ *      the site launch on `damkoto.pages.dev` and later move to a custom
+ *      domain by changing one variable and rebuilding.
+ *   2. The browser's own origin — correct when the app is served from the
+ *      domain it will actually live on.
+ *   3. The `.pages.dev` default — so a fresh clone builds something
+ *      deployable without any configuration at all.
+ *
+ * `import.meta.env` is replaced at build time by Vite; in a plain Node
+ * script (the pre-renderer) it is undefined, so `process.env` is checked
+ * there instead.
+ */
+const ENV_ORIGIN =
+  (typeof process !== 'undefined' &&
+    (process.env?.SITE_URL ?? process.env?.VITE_SITE_URL)) ||
+  (typeof import.meta !== 'undefined' &&
+    (import.meta as { env?: Record<string, string | undefined> }).env
+      ?.VITE_SITE_URL) ||
+  '';
+
 export const SITE_ORIGIN = (
-  typeof window !== 'undefined' && window.location?.origin
+  ENV_ORIGIN ||
+  (typeof window !== 'undefined' && window.location?.origin
     ? window.location.origin
-    : 'https://damkoto.com'
+    : 'https://damkoto.pages.dev')
 ).replace(/\/$/, '');
+
+/** The bare hostname, for the share text and the social card footer. */
+export const SITE_HOST = SITE_ORIGIN.replace(/^https?:\/\//, '');
 
 /** The social card image every page shares. */
 export const OG_IMAGE_PATH = '/cards/today-bazar-dor.png';

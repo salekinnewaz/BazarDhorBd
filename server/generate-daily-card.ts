@@ -19,6 +19,21 @@ import { Product } from './types';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
+/**
+ * The bare host shown in the card footer.
+ *
+ * The card is shared on social media and in WhatsApp groups, so it has to
+ * point at wherever the site actually lives — the `.pages.dev` host today,
+ * the custom domain tomorrow.
+ */
+const SITE_HOST = (
+  process.env.SITE_URL ||
+  process.env.VITE_SITE_URL ||
+  'https://damkoto.pages.dev'
+)
+  .replace(/\/$/, '')
+  .replace(/^https?:\/\//, '');
+
 /** The public snapshot the sync pipeline writes. */
 export const PRICES_PATH = path.resolve(__dirname, '../public/data/prices.json');
 
@@ -389,7 +404,7 @@ export function buildCardHtml(input: {
     </div>
 
     <div class="footer">
-      <div class="footer-brand">damkoto.com</div>
+      <div class="footer-brand">${SITE_HOST}</div>
       <div class="footer-tag">বাজার করার আগে দাম যাচাই করুন<br />ঢাকার কাঁচাবাজার ও অনলাইন স্টোরের তুলনা</div>
     </div>
   </div>

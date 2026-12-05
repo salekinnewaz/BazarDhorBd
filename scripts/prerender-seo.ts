@@ -53,8 +53,21 @@ const ROOT = path.resolve(HERE, '..');
 const DIST = path.join(ROOT, 'dist');
 const PRICES_PATH = path.join(ROOT, 'public', 'data', 'prices.json');
 
-/** The public origin used for canonical URLs and OG tags. */
-const ORIGIN = (process.env.SITE_ORIGIN ?? 'https://damkoto.com').replace(/\/$/, '');
+/**
+ * The public origin used for canonical URLs, OG tags and the sitemap.
+ *
+ * `SITE_URL` wins over `VITE_SITE_URL` so a CI job can point the build at a
+ * staging host without touching the variable the client bundle reads. The
+ * default is the `.pages.dev` hostname, so a fresh clone builds something
+ * deployable with no configuration at all — switching to a custom domain is
+ * then a one-variable change and a rebuild.
+ */
+const ORIGIN = (
+  process.env.SITE_URL ||
+  process.env.VITE_SITE_URL ||
+  process.env.SITE_ORIGIN ||
+  'https://damkoto.pages.dev'
+).replace(/\/$/, '');
 
 interface Snapshot {
   lastSyncAt?: string;

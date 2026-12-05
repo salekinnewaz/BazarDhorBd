@@ -13,12 +13,14 @@
     "preview": "vite preview",
     "sync": "tsx server/sync.ts",
     "sync:test": "tsx server/sync.ts --limit=5",
+    "sync:audit": "tsx server/audit-sync.ts",
     "card:daily": "tsx server/generate-daily-card.ts",
     "icons:pwa": "tsx scripts/generate-icons.ts",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
     "@tailwindcss/vite": "^4.3.3",
     "@vitejs/plugin-react": "^6.1.1",
     "cheerio": "^1.2.0",

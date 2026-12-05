@@ -10,6 +10,7 @@ import {
   Product,
 } from '../types';
 import { formatNumber, formatTaka } from './i18n';
+import { SITE_HOST } from './seo';
 
 export function getLowestOnlineOffer(product: Product): PlatformPrice {
   const inStock = product.platformPrices.filter((p) => p.stock !== 'out_of_stock');
@@ -350,8 +351,8 @@ export function formatWhatsAppShareList(
   lines.push('────────────────────');
   lines.push(
     lang === 'bn'
-      ? 'লাইভ বাজারদর ও নিজের লিস্ট বানান: damkoto.com'
-      : 'Live bazar prices and build your own list: damkoto.com',
+      ? `লাইভ বাজারদর ও নিজের লিস্ট বানান: ${SITE_HOST}`
+      : `Live bazar prices and build your own list: ${SITE_HOST}`,
   );
 
   return lines.join('\n');
