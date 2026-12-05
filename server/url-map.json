@@ -1,0 +1,604 @@
+{
+  "miniket-rice-5kg": {
+    "tcbKeywords": [
+      "চাল িরু (সমসিল্য কট )",
+      "চাল"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "nazirshail-rice-5kg": {
+    "tcbKeywords": [
+      "চাল িরু (িাসির)",
+      "চাল"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "soybean-oil-5l": {
+    "tcbKeywords": [
+      "সয়াবিন তেল",
+      "তেল"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "atta-2kg": {
+    "tcbKeywords": [
+      "আটা (প্ াল্য কট )",
+      "আটা"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "deshi-moshur-dal-1kg": {
+    "tcbKeywords": [
+      "মশু র ডাল",
+      "ডাল"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "refined-sugar-1kg": {
+    "tcbKeywords": [
+      "সিঁ য়াি",
+      "চিনি"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "aci-pure-salt-1kg": {
+    "tcbKeywords": [
+      "লবর্",
+      "লবণ"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "brown-eggs-12pcs": {
+    "tcbKeywords": [
+      "সডম (ফামব)",
+      "ডিম"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "broiler-chicken-1kg": {
+    "tcbKeywords": [
+      "রগী (ব্র য়লার)",
+      "মুরগি"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "sonali-chicken-1kg": {
+    "tcbKeywords": [
+      "রগী (পদশী)",
+      "মুরগি"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "beef-regular-1kg": {
+    "tcbKeywords": [
+      "গরু",
+      "গরুর মাংস"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "deshi-onion-1kg": {
+    "tcbKeywords": [
+      "পলবু",
+      "পেঁয়াজ"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "potato-diamond-1kg": {
+    "tcbKeywords": [
+      "আলু (পু রািি)",
+      "আলু"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "deshi-garlic-1kg": {
+    "tcbKeywords": [
+      "রসু ি",
+      "রসুন"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "green-chili-250g": {
+    "tcbKeywords": [
+      "কাঁ চামসরচ",
+      "মরিচ"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "milk-powder-500g": {
+    "tcbKeywords": [
+      "পেসডাং কল্য ব",
+      "দুধ"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "aarong-liquid-milk-1l": {
+    "tcbKeywords": [
+      "াম অল্য য়ল (লু ি)",
+      "দুধ"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "ispahani-tea-400g": {
+    "tcbKeywords": [
+      "চা পাতা",
+      "চা"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "detergent-powder-1kg": {
+    "tcbKeywords": [
+      "ডিটারজেন্ট"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "vim-dishwash-500ml": {
+    "tcbKeywords": [
+      "ডিশওয়াশ"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "chinigura-polao-1kg": {
+    "tcbKeywords": [
+      "চাল সু গন্ধ ী (প ালাও)",
+      "চাল"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "br28-rice-5kg": {
+    "tcbKeywords": [
+      "চাল (মাঝারী )(আটাশ)",
+      "চাল"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "maida-1kg": {
+    "tcbKeywords": [
+      "ময়দা (প ালা)",
+      "ময়দা"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "mug-dal-1kg": {
+    "tcbKeywords": [
+      "গ ডাল",
+      "ডাল"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "chola-boot-1kg": {
+    "tcbKeywords": [
+      "প ালা",
+      "ডাল"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "chira-1kg": {
+    "tcbKeywords": [
+      "চিড়া"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "suji-500g": {
+    "tcbKeywords": [
+      "সুজি"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "soybean-oil-1l": {
+    "tcbKeywords": [
+      "সয়াবিন তেল",
+      "তেল"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "mustard-oil-1l": {
+    "tcbKeywords": [
+      "সরিষার তেল",
+      "তেল"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "aarong-ghee-400g": {
+    "tcbKeywords": [
+      "দারু সচসি",
+      "ঘি"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "rice-bran-oil-5l": {
+    "tcbKeywords": [
+      "ধানের তেল",
+      "তেল"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "ginger-1kg": {
+    "tcbKeywords": [
+      "আদা (পদশী)",
+      "আদা"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "tomato-1kg": {
+    "tcbKeywords": [
+      "টমেটো"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "cucumber-1kg": {
+    "tcbKeywords": [
+      "শিা",
+      "শসা"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "eggplant-begun-1kg": {
+    "tcbKeywords": [
+      "পবগু ি",
+      "বেগুন"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "lemon-hali": {
+    "tcbKeywords": [
+      "পিি ািা",
+      "লেবু"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "turmeric-powder-200g": {
+    "tcbKeywords": [
+      "হলু দ",
+      "হলুদ"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "chili-powder-200g": {
+    "tcbKeywords": [
+      "কিা মসরচ",
+      "মরিচ গুঁড়া"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "cumin-jira-100g": {
+    "tcbKeywords": [
+      "জিরা"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "rui-fish-1kg": {
+    "tcbKeywords": [
+      "রুই",
+      "রুই মাছ"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "pangas-fish-1kg": {
+    "tcbKeywords": [
+      "পাঙ্গাস",
+      "পাঙ্গাস মাছ"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "tilapia-fish-1kg": {
+    "tcbKeywords": [
+      "প জু র",
+      "তিলাপিয়া মাছ"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "ilish-fish-1kg": {
+    "tcbKeywords": [
+      "ইসলশ",
+      "ইলিশ মাছ"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "mutton-khashi-1kg": {
+    "tcbKeywords": [
+      "গ ডাল",
+      "খাসির মাংস"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "duck-eggs-12pcs": {
+    "tcbKeywords": [
+      "সডম (ফামব)",
+      "ডিম"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "condensed-milk-397g": {
+    "tcbKeywords": [
+      "পেসডাং কল্য ব",
+      "দুধ"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "aarong-butter-200g": {
+    "tcbKeywords": [
+      "সচসি",
+      "মাখন"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "maggi-noodles-8pack": {
+    "tcbKeywords": [
+      "নুডলস",
+      "ম্যাগি"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "nescafe-coffee-100g": {
+    "tcbKeywords": [
+      "কফি"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "energy-biscuit-pack": {
+    "tcbKeywords": [
+      "বিস্কুট"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "harpic-toilet-500ml": {
+    "tcbKeywords": [
+      "হারপিক"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "savlon-antiseptic-500ml": {
+    "tcbKeywords": [
+      "স্যাভলন"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "lifebuoy-soap-3pack": {
+    "tcbKeywords": [
+      "সাবান"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "pepsodent-200g": {
+    "tcbKeywords": [
+      "দাঁতের পাস্টা"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "bashundhara-tissue-box": {
+    "tcbKeywords": [
+      "টিস্যু"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  },
+  "aci-aerosol-475ml": {
+    "tcbKeywords": [
+      "ডিওডোরেন্ট"
+    ],
+    "stores": {
+      "chaldal": "",
+      "shwapno": "",
+      "meenabazar": ""
+    }
+  }
+}

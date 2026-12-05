@@ -1,0 +1,14 @@
+# Cloudflare Pages routing.
+#
+# The pre-rendered SEO pages are real files in `dist/` — `dist/price/<slug>/index.html`
+# and friends. Cloudflare Pages serves a real file whenever one exists, so
+# those routes need no rule at all. This file only handles the paths that
+# do NOT have a file behind them.
+
+# The API is served by the backend, not by Pages.
+/api/*  https://damkoto.com/api/:splat  200
+
+# Everything else falls back to the app shell, which reads the path and
+# renders the matching route. The pre-rendered files win over this rule
+# because Pages checks for a real file first.
+/*  /index.html  200

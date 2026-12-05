@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# The live price snapshot and the social card ARE tracked: the SEO
+# pre-renderer reads `public/data/prices.json` at build time, and the
+# nightly workflow commits the new snapshot back so Cloudflare Pages
+# rebuilds with fresh prices. Ignoring them would break both.
+server/data/store.json.*.tmp

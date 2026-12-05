@@ -1,0 +1,54 @@
+{
+  "name": "দামকতো — বাজারদর",
+  "short_name": "দামকতো",
+  "description": "ঢাকার অনলাইন স্টোর ও কাঁচাবাজারের আজকের বাজারদর তুলনা — অফলাইনেও কাজ করে।",
+  "lang": "bn",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F8F7",
+  "theme_color": "#047857",
+  "categories": ["shopping", "food", "utilities"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "আমার বাজার লিস্ট",
+      "short_name": "বাজার লিস্ট",
+      "url": "/?tab=list",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "আজকের দর কার্ড",
+      "short_name": "দর কার্ড",
+      "url": "/ramadan-bazar-dor",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

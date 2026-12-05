@@ -1,0 +1,122 @@
+name: Sync prices
+
+# The nightly price sync.
+#
+# The scrapers pull today's prices from the online stores, regenerate the
+# social card, and commit the result back to `main`. Cloudflare Pages watches
+# `main` and rebuilds, so the whole pipeline costs nothing.
+#
+# It runs twice a day, because the shops update their prices in the morning
+# and again in the afternoon — and because the local kacha bazar prices move
+# through the day too.
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: 'Only sync the first N products (for a quick test)'
+        required: false
+        default: '0'
+  schedule:
+    # 03:00 UTC = 9:00 AM Dhaka time.
+    - cron: '0 3 * * *'
+    # 08:00 UTC = 2:00 PM Dhaka time.
+    - cron: '0 8 * * *'
+
+# A scheduled run that fails should not cancel a manual one that is in
+# progress.
+concurrency:
+  group: sync-prices
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    name: Scrape and publish prices
+    runs-on: ubuntu-latest
+    # A scheduled run should only touch the default branch — a fork's prices
+    # would be noise, and committing to a feature branch is not wanted.
+    # A manual run is allowed anywhere so the sync can be tested.
+    if: github.event_name == 'workflow_dispatch' || github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright Chromium
+        # The scrapers need a real browser — the stores render their prices
+        # with JavaScript, so a plain HTTP fetch returns an empty page.
+        run: npx playwright install --with-deps chromium
+
+      - name: Sync prices and rebuild the social card
+        env:
+          # The stores rate-limit by IP; the runner's address is shared, so
+          # the scrapers are told to go slowly.
+          SCRAPE_CONCURRENCY: '1'
+        run: |
+          if [ "${{ inputs.limit }}" != "" ] && [ "${{ inputs.limit }}" != "0" ]; then
+            npm run sync -- --limit="${{ inputs.limit }}"
+          else
+            npm run sync
+          fi
+
+      - name: Check what changed
+        id: changes
+        run: |
+          git add -A
+          if git diff --staged --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No price changes — nothing to commit."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "Changed files:"
+            git diff --staged --name-only
+          fi
+
+      - name: Commit and push
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(prices): daily sync $(date -u +'%Y-%m-%d %H:%M UTC')"
+          # The push triggers the Cloudflare Pages rebuild, which is where
+          # the site actually goes live.
+          git push origin HEAD:${{ github.ref_name }}
+
+  # A failed scrape should be visible, but it should not fail the whole
+  # workflow — the site keeps serving the last good snapshot, and the next
+  # scheduled run will try again.
+  notify-failure:
+    name: Report failure
+    runs-on: ubuntu-latest
+    needs: sync
+    if: failure()
+    steps:
+      - name: Open an issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: 'Price sync failed',
+              body: [
+                'The price sync failed on `' + context.ref + '`.',
+                '',
+                'The site is still serving the last good snapshot — this is not',
+                'urgent, but the prices are going stale.',
+                '',
+                'Run: https://github.com/' + context.repo.owner + '/' + context.repo.repo + '/actions/runs/' + context.runId,
+              ].join('\n'),
+            });

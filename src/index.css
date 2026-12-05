@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+  --font-bn: "Hind Siliguri", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  .lang-bn {
+    font-family: var(--font-bn);
+  }
+
+  /* Crisp tabular numbers for currency & comparison tables */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Hide scrollbars cleanly for horizontal category scrollers */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/*
+ * The static SEO summary.
+ *
+ * The pre-renderer writes a readable summary of every price page into the
+ * HTML so a crawler sees the live prices without running the app. Once
+ * React has mounted, the app's own view takes over and the summary is
+ * hidden — otherwise the shopper would see the content twice.
+ *
+ * The rule keys off an attribute the app sets on `#root`, because the
+ * static HTML has to be *visible* before the stylesheet loads.
+ */
+#root[data-seo-ready='true'] ~ #seo-static {
+  display: none;
+}
