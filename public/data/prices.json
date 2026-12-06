@@ -1,5 +1,5 @@
 {
-  "lastSyncAt": "2026-12-05T16:46:53.499Z",
+  "lastSyncAt": "2026-12-06T11:23:34.251Z",
   "products": [
     {
       "id": "miniket-rice-5kg",
@@ -237,6 +237,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 441,
+          "localBazar": 382,
+          "tcbRate": 375
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 441,
           "localBazar": 382,
           "tcbRate": 375
@@ -478,6 +485,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 488,
+          "localBazar": 428,
+          "tcbRate": 400
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 488,
           "localBazar": 428,
           "tcbRate": 400
@@ -725,6 +739,13 @@
           "onlineAvg": 944,
           "localBazar": 866,
           "tcbRate": 850
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 944,
+          "localBazar": 866,
+          "tcbRate": 850
         }
       ]
     },
@@ -965,6 +986,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 122,
+          "localBazar": 117,
+          "tcbRate": 130
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 122,
           "localBazar": 117,
           "tcbRate": 130
@@ -1210,6 +1238,13 @@
           "onlineAvg": 148,
           "localBazar": 137,
           "tcbRate": 90
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 148,
+          "localBazar": 137,
+          "tcbRate": 90
         }
       ]
     },
@@ -1450,6 +1485,13 @@
           "onlineAvg": 134,
           "localBazar": 133,
           "tcbRate": 50
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 134,
+          "localBazar": 133,
+          "tcbRate": 50
         }
       ]
     },
@@ -1686,6 +1728,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 42,
+          "localBazar": 41,
+          "tcbRate": 40
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 42,
           "localBazar": 41,
           "tcbRate": 40
@@ -1932,6 +1981,13 @@
           "onlineAvg": 159,
           "localBazar": 147,
           "tcbRate": 43
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 159,
+          "localBazar": 147,
+          "tcbRate": 43
         }
       ]
     },
@@ -2172,6 +2228,13 @@
           "onlineAvg": 256,
           "localBazar": 203,
           "tcbRate": 170
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 256,
+          "localBazar": 203,
+          "tcbRate": 170
         }
       ]
     },
@@ -2409,6 +2472,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 370,
+          "localBazar": 321,
+          "tcbRate": 600
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 370,
           "localBazar": 321,
           "tcbRate": 600
@@ -2653,6 +2723,13 @@
           "onlineAvg": 791,
           "localBazar": 756,
           "tcbRate": 800
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 791,
+          "localBazar": 756,
+          "tcbRate": 800
         }
       ]
     },
@@ -2894,6 +2971,13 @@
           "onlineAvg": 110,
           "localBazar": 95,
           "tcbRate": 20
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 110,
+          "localBazar": 95,
+          "tcbRate": 20
         }
       ]
     },
@@ -3130,6 +3214,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 62,
+          "localBazar": 53,
+          "tcbRate": 25
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 62,
           "localBazar": 53,
           "tcbRate": 25
@@ -3373,6 +3464,13 @@
           "onlineAvg": 245,
           "localBazar": 218,
           "tcbRate": 100
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 245,
+          "localBazar": 218,
+          "tcbRate": 100
         }
       ]
     },
@@ -3611,6 +3709,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 55,
+          "localBazar": 43,
+          "tcbRate": 20
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 55,
           "localBazar": 43,
           "tcbRate": 20
@@ -3857,6 +3962,13 @@
           "onlineAvg": 438,
           "localBazar": 432,
           "tcbRate": 410
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 438,
+          "localBazar": 432,
+          "tcbRate": 410
         }
       ]
     },
@@ -4099,6 +4211,13 @@
           "onlineAvg": 96,
           "localBazar": 95,
           "tcbRate": 190
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 96,
+          "localBazar": 95,
+          "tcbRate": 190
         }
       ]
     },
@@ -4337,6 +4456,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 231,
+          "localBazar": 228,
+          "tcbRate": 215
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 231,
           "localBazar": 228,
           "tcbRate": 215
@@ -4582,6 +4708,13 @@
           "onlineAvg": 219,
           "localBazar": 217,
           "tcbRate": 195
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 219,
+          "localBazar": 217,
+          "tcbRate": 195
         }
       ]
     },
@@ -4819,6 +4952,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 161,
+          "localBazar": 162,
+          "tcbRate": 145
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 161,
           "localBazar": 162,
           "tcbRate": 145
@@ -5063,6 +5203,13 @@
           "onlineAvg": 155,
           "localBazar": 144,
           "tcbRate": 130
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 155,
+          "localBazar": 144,
+          "tcbRate": 130
         }
       ]
     },
@@ -5301,6 +5448,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 330,
+          "localBazar": 316,
+          "tcbRate": 290
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 330,
           "localBazar": 316,
           "tcbRate": 290
@@ -5544,6 +5698,13 @@
           "onlineAvg": 75,
           "localBazar": 72,
           "tcbRate": 70
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 75,
+          "localBazar": 72,
+          "tcbRate": 70
         }
       ]
     },
@@ -5781,6 +5942,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 192,
+          "localBazar": 179,
+          "tcbRate": 130
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 192,
           "localBazar": 179,
           "tcbRate": 130
@@ -6025,6 +6193,13 @@
           "onlineAvg": 135,
           "localBazar": 124,
           "tcbRate": 50
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 135,
+          "localBazar": 124,
+          "tcbRate": 50
         }
       ]
     },
@@ -6263,6 +6438,13 @@
           "onlineAvg": 97,
           "localBazar": 88,
           "tcbRate": 80
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 97,
+          "localBazar": 88,
+          "tcbRate": 80
         }
       ]
     },
@@ -6498,6 +6680,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 55,
+          "localBazar": 53,
+          "tcbRate": 48
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 55,
           "localBazar": 53,
           "tcbRate": 48
@@ -6741,6 +6930,13 @@
           "onlineAvg": 176,
           "localBazar": 176,
           "tcbRate": 170
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 176,
+          "localBazar": 176,
+          "tcbRate": 170
         }
       ]
     },
@@ -6981,6 +7177,13 @@
           "onlineAvg": 299,
           "localBazar": 288,
           "tcbRate": 270
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 299,
+          "localBazar": 288,
+          "tcbRate": 270
         }
       ]
     },
@@ -7217,6 +7420,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 655,
+          "localBazar": 644,
+          "tcbRate": 220
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 655,
           "localBazar": 644,
           "tcbRate": 220
@@ -7460,6 +7670,13 @@
           "onlineAvg": 1031,
           "localBazar": 1018,
           "tcbRate": 980
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 1031,
+          "localBazar": 1018,
+          "tcbRate": 980
         }
       ]
     },
@@ -7695,6 +7912,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 235,
+          "localBazar": 198,
+          "tcbRate": 100
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 235,
           "localBazar": 198,
           "tcbRate": 100
@@ -7937,6 +8161,13 @@
           "onlineAvg": 79,
           "localBazar": 63,
           "tcbRate": 55
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 79,
+          "localBazar": 63,
+          "tcbRate": 55
         }
       ]
     },
@@ -8173,6 +8404,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 73,
+          "localBazar": 57,
+          "tcbRate": 50
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 73,
           "localBazar": 57,
           "tcbRate": 50
@@ -8415,6 +8653,13 @@
           "onlineAvg": 83,
           "localBazar": 67,
           "tcbRate": 70
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 83,
+          "localBazar": 67,
+          "tcbRate": 70
         }
       ]
     },
@@ -8651,6 +8896,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 48,
+          "localBazar": 34,
+          "tcbRate": 960
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 48,
           "localBazar": 34,
           "tcbRate": 960
@@ -8894,6 +9146,13 @@
           "onlineAvg": 109,
           "localBazar": 105,
           "tcbRate": 64
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 109,
+          "localBazar": 105,
+          "tcbRate": 64
         }
       ]
     },
@@ -9130,6 +9389,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 128,
+          "localBazar": 125,
+          "tcbRate": 64
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 128,
           "localBazar": 125,
           "tcbRate": 64
@@ -9373,6 +9639,13 @@
           "onlineAvg": 96,
           "localBazar": 88,
           "tcbRate": 80
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 96,
+          "localBazar": 88,
+          "tcbRate": 80
         }
       ]
     },
@@ -9610,6 +9883,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 430,
+          "localBazar": 375,
+          "tcbRate": 340
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 430,
           "localBazar": 375,
           "tcbRate": 340
@@ -9852,6 +10132,13 @@
           "onlineAvg": 237,
           "localBazar": 205,
           "tcbRate": 185
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 237,
+          "localBazar": 205,
+          "tcbRate": 185
         }
       ]
     },
@@ -10088,6 +10375,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 255,
+          "localBazar": 220,
+          "tcbRate": 350
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 255,
           "localBazar": 220,
           "tcbRate": 350
@@ -10331,6 +10625,13 @@
           "onlineAvg": 1812,
           "localBazar": 1619,
           "tcbRate": 800
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 1812,
+          "localBazar": 1619,
+          "tcbRate": 800
         }
       ]
     },
@@ -10568,6 +10869,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 1195,
+          "localBazar": 1137,
+          "tcbRate": 130
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 1195,
           "localBazar": 1137,
           "tcbRate": 130
@@ -10811,6 +11119,13 @@
           "onlineAvg": 235,
           "localBazar": 219,
           "tcbRate": 43
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 235,
+          "localBazar": 219,
+          "tcbRate": 43
         }
       ]
     },
@@ -11051,6 +11366,13 @@
           "onlineAvg": 88,
           "localBazar": 87,
           "tcbRate": 82
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 88,
+          "localBazar": 87,
+          "tcbRate": 82
         }
       ]
     },
@@ -11287,6 +11609,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 282,
+          "localBazar": 277,
+          "tcbRate": 22
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 282,
           "localBazar": 277,
           "tcbRate": 22
@@ -11530,6 +11859,13 @@
           "onlineAvg": 167,
           "localBazar": 166,
           "tcbRate": 155
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 167,
+          "localBazar": 166,
+          "tcbRate": 155
         }
       ]
     },
@@ -11765,6 +12101,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 420,
+          "localBazar": 418,
+          "tcbRate": 390
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 420,
           "localBazar": 418,
           "tcbRate": 390
@@ -12008,6 +12351,13 @@
           "onlineAvg": 83,
           "localBazar": 82,
           "tcbRate": 75
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 83,
+          "localBazar": 82,
+          "tcbRate": 75
         }
       ]
     },
@@ -12247,6 +12597,13 @@
           "onlineAvg": 136,
           "localBazar": 135,
           "tcbRate": 125
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 136,
+          "localBazar": 135,
+          "tcbRate": 125
         }
       ]
     },
@@ -12483,6 +12840,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 227,
+          "localBazar": 225,
+          "tcbRate": 210
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 227,
           "localBazar": 225,
           "tcbRate": 210
@@ -12727,6 +13091,13 @@
           "onlineAvg": 180,
           "localBazar": 177,
           "tcbRate": 165
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 180,
+          "localBazar": 177,
+          "tcbRate": 165
         }
       ]
     },
@@ -12966,6 +13337,13 @@
           "onlineAvg": 143,
           "localBazar": 142,
           "tcbRate": 130
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 143,
+          "localBazar": 142,
+          "tcbRate": 130
         }
       ]
     },
@@ -13201,6 +13579,13 @@
         {
           "date": "2026-12-05",
           "dateBn": "০৫ ডিসে",
+          "onlineAvg": 84,
+          "localBazar": 82,
+          "tcbRate": 75
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
           "onlineAvg": 84,
           "localBazar": 82,
           "tcbRate": 75
@@ -13444,6 +13829,13 @@
           "onlineAvg": 401,
           "localBazar": 398,
           "tcbRate": 375
+        },
+        {
+          "date": "2026-12-06",
+          "dateBn": "০৬ ডিসে",
+          "onlineAvg": 401,
+          "localBazar": 398,
+          "tcbRate": 375
         }
       ]
     }
@@ -13582,7 +13974,7 @@
   ],
   "syncMeta": {
     "miniket-rice-5kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.475Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.219Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -13590,7 +13982,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.464Z",
+          "scrapedAt": "2026-12-06T11:23:34.208Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13600,7 +13992,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.464Z",
+          "scrapedAt": "2026-12-06T11:23:34.208Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13610,14 +14002,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.464Z",
+          "scrapedAt": "2026-12-06T11:23:34.208Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "nazirshail-rice-5kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.475Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.219Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -13625,7 +14017,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.475Z",
+          "scrapedAt": "2026-12-06T11:23:34.219Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13635,7 +14027,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.475Z",
+          "scrapedAt": "2026-12-06T11:23:34.219Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13645,14 +14037,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.475Z",
+          "scrapedAt": "2026-12-06T11:23:34.219Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "soybean-oil-5l": {
-      "lastSyncedAt": "2026-12-05T16:46:53.475Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.220Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -13660,7 +14052,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.475Z",
+          "scrapedAt": "2026-12-06T11:23:34.219Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13670,7 +14062,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.475Z",
+          "scrapedAt": "2026-12-06T11:23:34.219Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13680,14 +14072,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.475Z",
+          "scrapedAt": "2026-12-06T11:23:34.219Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "atta-2kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.475Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.220Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -13695,7 +14087,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.475Z",
+          "scrapedAt": "2026-12-06T11:23:34.220Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13705,7 +14097,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.475Z",
+          "scrapedAt": "2026-12-06T11:23:34.220Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13715,14 +14107,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.475Z",
+          "scrapedAt": "2026-12-06T11:23:34.220Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "deshi-moshur-dal-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.475Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.220Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -13730,7 +14122,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.475Z",
+          "scrapedAt": "2026-12-06T11:23:34.220Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13740,7 +14132,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.475Z",
+          "scrapedAt": "2026-12-06T11:23:34.220Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13750,14 +14142,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.475Z",
+          "scrapedAt": "2026-12-06T11:23:34.220Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "refined-sugar-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.476Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.220Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -13765,7 +14157,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.220Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13775,7 +14167,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.220Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13785,14 +14177,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.220Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "aci-pure-salt-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.476Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.220Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -13800,7 +14192,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.220Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13810,7 +14202,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.220Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13820,14 +14212,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.220Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "brown-eggs-12pcs": {
-      "lastSyncedAt": "2026-12-05T16:46:53.476Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.220Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -13835,7 +14227,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.220Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13845,7 +14237,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.220Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13855,14 +14247,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.220Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "broiler-chicken-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.476Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.221Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -13870,7 +14262,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.220Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13880,7 +14272,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.220Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13890,14 +14282,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.220Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "sonali-chicken-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.476Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.221Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -13905,7 +14297,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.221Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13915,7 +14307,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.221Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13925,14 +14317,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.221Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "beef-regular-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.476Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.221Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -13940,7 +14332,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.221Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13950,7 +14342,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.221Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13960,14 +14352,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.221Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "deshi-onion-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.476Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.221Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -13975,7 +14367,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.221Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13985,7 +14377,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.221Z",
           "error": "unmapped",
           "stale": true
         },
@@ -13995,14 +14387,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.221Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "potato-diamond-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.476Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.221Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14010,7 +14402,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.221Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14020,7 +14412,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.221Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14030,14 +14422,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.221Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "deshi-garlic-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.477Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.221Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14045,7 +14437,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.221Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14055,7 +14447,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.221Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14065,14 +14457,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.476Z",
+          "scrapedAt": "2026-12-06T11:23:34.221Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "green-chili-250g": {
-      "lastSyncedAt": "2026-12-05T16:46:53.477Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.222Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14080,7 +14472,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.221Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14090,7 +14482,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.221Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14100,14 +14492,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.221Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "milk-powder-500g": {
-      "lastSyncedAt": "2026-12-05T16:46:53.477Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.222Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14115,7 +14507,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.222Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14125,7 +14517,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.222Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14135,14 +14527,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.222Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "aarong-liquid-milk-1l": {
-      "lastSyncedAt": "2026-12-05T16:46:53.477Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.222Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14150,7 +14542,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.222Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14160,7 +14552,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.222Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14170,14 +14562,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.222Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "ispahani-tea-400g": {
-      "lastSyncedAt": "2026-12-05T16:46:53.477Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.222Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14185,7 +14577,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.222Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14195,7 +14587,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.222Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14205,14 +14597,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.222Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "detergent-powder-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.477Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.222Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14220,7 +14612,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.222Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14230,7 +14622,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.222Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14240,14 +14632,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.222Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "vim-dishwash-500ml": {
-      "lastSyncedAt": "2026-12-05T16:46:53.477Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.223Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14255,7 +14647,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.222Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14265,7 +14657,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.222Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14275,14 +14667,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.222Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "chinigura-polao-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.478Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.223Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14290,7 +14682,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14300,7 +14692,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14310,14 +14702,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.477Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "br28-rice-5kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.478Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.223Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14325,7 +14717,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14335,7 +14727,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14345,14 +14737,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "maida-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.478Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.223Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14360,7 +14752,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14370,7 +14762,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14380,14 +14772,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "mug-dal-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.478Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.223Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14395,7 +14787,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14405,7 +14797,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14415,14 +14807,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "chola-boot-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.478Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.223Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14430,7 +14822,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14440,7 +14832,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14450,14 +14842,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "chira-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.478Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.223Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14465,7 +14857,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14475,7 +14867,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14485,14 +14877,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "suji-500g": {
-      "lastSyncedAt": "2026-12-05T16:46:53.478Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.224Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14500,7 +14892,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14510,7 +14902,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14520,14 +14912,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.223Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "soybean-oil-1l": {
-      "lastSyncedAt": "2026-12-05T16:46:53.478Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.224Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14535,7 +14927,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14545,7 +14937,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14555,14 +14947,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "mustard-oil-1l": {
-      "lastSyncedAt": "2026-12-05T16:46:53.478Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.224Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14570,7 +14962,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14580,7 +14972,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14590,14 +14982,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "aarong-ghee-400g": {
-      "lastSyncedAt": "2026-12-05T16:46:53.478Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.224Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14605,7 +14997,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14615,7 +15007,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14625,14 +15017,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.478Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "rice-bran-oil-5l": {
-      "lastSyncedAt": "2026-12-05T16:46:53.479Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.224Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14640,7 +15032,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14650,7 +15042,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14660,14 +15052,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "ginger-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.479Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.224Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14675,7 +15067,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14685,7 +15077,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14695,14 +15087,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "tomato-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.479Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.224Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14710,7 +15102,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14720,7 +15112,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14730,14 +15122,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "cucumber-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.479Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.225Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14745,7 +15137,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14755,7 +15147,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14765,14 +15157,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.224Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "eggplant-begun-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.479Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.225Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14780,7 +15172,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14790,7 +15182,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14800,14 +15192,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "lemon-hali": {
-      "lastSyncedAt": "2026-12-05T16:46:53.479Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.225Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14815,7 +15207,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14825,7 +15217,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14835,14 +15227,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "turmeric-powder-200g": {
-      "lastSyncedAt": "2026-12-05T16:46:53.479Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.225Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14850,7 +15242,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14860,7 +15252,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14870,14 +15262,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "chili-powder-200g": {
-      "lastSyncedAt": "2026-12-05T16:46:53.479Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.225Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14885,7 +15277,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14895,7 +15287,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14905,14 +15297,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "cumin-jira-100g": {
-      "lastSyncedAt": "2026-12-05T16:46:53.479Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.225Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14920,7 +15312,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14930,7 +15322,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14940,14 +15332,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "rui-fish-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.480Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.225Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14955,7 +15347,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14965,7 +15357,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         },
@@ -14975,14 +15367,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.479Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "pangas-fish-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.480Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.226Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -14990,7 +15382,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15000,7 +15392,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15010,14 +15402,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.225Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "tilapia-fish-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.480Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.226Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -15025,7 +15417,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15035,7 +15427,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15045,14 +15437,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "ilish-fish-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.480Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.226Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -15060,7 +15452,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15070,7 +15462,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15080,14 +15472,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "mutton-khashi-1kg": {
-      "lastSyncedAt": "2026-12-05T16:46:53.480Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.226Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -15095,7 +15487,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15105,7 +15497,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15115,14 +15507,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "duck-eggs-12pcs": {
-      "lastSyncedAt": "2026-12-05T16:46:53.480Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.226Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -15130,7 +15522,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15140,7 +15532,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15150,14 +15542,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "condensed-milk-397g": {
-      "lastSyncedAt": "2026-12-05T16:46:53.480Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.226Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -15165,7 +15557,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15175,7 +15567,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15185,14 +15577,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "aarong-butter-200g": {
-      "lastSyncedAt": "2026-12-05T16:46:53.480Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.226Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -15200,7 +15592,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15210,7 +15602,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15220,14 +15612,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "maggi-noodles-8pack": {
-      "lastSyncedAt": "2026-12-05T16:46:53.480Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.227Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -15235,7 +15627,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15245,7 +15637,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15255,14 +15647,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.226Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "nescafe-coffee-100g": {
-      "lastSyncedAt": "2026-12-05T16:46:53.480Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.227Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -15270,7 +15662,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15280,7 +15672,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15290,14 +15682,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.480Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "energy-biscuit-pack": {
-      "lastSyncedAt": "2026-12-05T16:46:53.481Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.227Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -15305,7 +15697,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15315,7 +15707,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15325,14 +15717,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "harpic-toilet-500ml": {
-      "lastSyncedAt": "2026-12-05T16:46:53.481Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.227Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -15340,7 +15732,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15350,7 +15742,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15360,14 +15752,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "savlon-antiseptic-500ml": {
-      "lastSyncedAt": "2026-12-05T16:46:53.481Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.227Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -15375,7 +15767,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15385,7 +15777,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15395,14 +15787,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "lifebuoy-soap-3pack": {
-      "lastSyncedAt": "2026-12-05T16:46:53.481Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.227Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -15410,7 +15802,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15420,7 +15812,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15430,14 +15822,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "pepsodent-200g": {
-      "lastSyncedAt": "2026-12-05T16:46:53.481Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.227Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -15445,7 +15837,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15455,7 +15847,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15465,14 +15857,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "bashundhara-tissue-box": {
-      "lastSyncedAt": "2026-12-05T16:46:53.481Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.227Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -15480,7 +15872,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15490,7 +15882,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15500,14 +15892,14 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.227Z",
           "error": "unmapped",
           "stale": true
         }
       }
     },
     "aci-aerosol-475ml": {
-      "lastSyncedAt": "2026-12-05T16:46:53.481Z",
+      "lastSyncedAt": "2026-12-06T11:23:34.228Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -15515,7 +15907,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.228Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15525,7 +15917,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.228Z",
           "error": "unmapped",
           "stale": true
         },
@@ -15535,7 +15927,7 @@
           "price": null,
           "inStock": true,
           "url": "",
-          "scrapedAt": "2026-12-05T16:46:53.481Z",
+          "scrapedAt": "2026-12-06T11:23:34.228Z",
           "error": "unmapped",
           "stale": true
         }
