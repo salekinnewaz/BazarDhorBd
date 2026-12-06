@@ -1,6 +1,7 @@
 import { BrowserContext } from 'playwright';
 import { ScrapeResult } from '../types';
 import { extractProduct, PriceBand, ProductMatch } from './extract';
+import { alternativeSearchUrls } from './product-nouns';
 import { gotoWithRetry, politeDelay } from './browser';
 
 export const CHALDAL_SEARCH_URL = 'https://chaldal.com/search/';
@@ -39,8 +40,34 @@ export async function scrapeChaldal(
       .click({ timeout: 1500 })
       .catch(() => undefined);
 
-    await page.waitForTimeout(1200);
-    return await extractProduct(page, url, band, match);
+    // Chaldal's search grid arrives over the network, so the wait is for
+    // a price to be on the page rather than a fixed pause — a slow
+    // response would otherwise be read as an empty grid.
+    await page
+      .waitForSelector('[class*="price" i], [itemprop="price"]', { timeout: 12000 })
+      .catch(() => undefined);
+
+    await page.waitForTimeout(600);
+    const result = await extractProduct(page, url, band, match);
+    if (result.price !== null) return result;
+
+    // The shop's own spelling of a word can reach a different shelf: the
+    // catalogue's "ilish" is shelved as "hilsha", and only the shop's word
+    // finds the one-kilo pack. The search is retried with that spelling
+    // when the mapped URL comes back empty.
+    const alternatives = alternativeSearchUrls(url, match.keywords ?? []);
+    let best = result;
+    for (const alternative of alternatives) {
+      await gotoWithRetry(page, alternative);
+      await page
+        .waitForSelector('[class*="price" i], [itemprop="price"]', { timeout: 12000 })
+        .catch(() => undefined);
+      await page.waitForTimeout(600);
+      const retry = await extractProduct(page, alternative, band, match);
+      if (retry.price !== null) return retry;
+      if (!best.error || retry.error) best = retry;
+    }
+    return best;
   } catch (err) {
     return {
       price: null,

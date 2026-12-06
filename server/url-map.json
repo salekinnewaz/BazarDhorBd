@@ -5,9 +5,9 @@
       "চাল"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/miniket%20rice",
+      "shwapno": "https://www.shwapno.com/search?q=miniket%20rice",
+      "meenabazar": "https://meenabazaronline.com/search/miniket%20rice"
     }
   },
   "nazirshail-rice-5kg": {
@@ -16,9 +16,9 @@
       "চাল"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/nazirshail%20rice",
+      "shwapno": "https://www.shwapno.com/search?q=nazirshail%20rice",
+      "meenabazar": "https://meenabazaronline.com/search/nazirshail%20rice"
     }
   },
   "soybean-oil-5l": {
@@ -27,9 +27,9 @@
       "তেল"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/soyabean%20oil",
+      "shwapno": "https://www.shwapno.com/search?q=soyabean%20oil",
+      "meenabazar": "https://meenabazaronline.com/search/soyabean%20oil"
     }
   },
   "atta-2kg": {
@@ -38,9 +38,9 @@
       "আটা"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/whole%20wheat%20atta",
+      "shwapno": "https://www.shwapno.com/search?q=whole%20wheat%20atta",
+      "meenabazar": "https://meenabazaronline.com/search/whole%20wheat%20atta"
     }
   },
   "deshi-moshur-dal-1kg": {
@@ -49,9 +49,9 @@
       "ডাল"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/moshur%20dal",
+      "shwapno": "https://www.shwapno.com/search?q=moshur%20dal",
+      "meenabazar": "https://meenabazaronline.com/search/moshur%20dal"
     }
   },
   "refined-sugar-1kg": {
@@ -60,9 +60,9 @@
       "চিনি"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/refined%20sugar",
+      "shwapno": "https://www.shwapno.com/search?q=refined%20sugar",
+      "meenabazar": "https://meenabazaronline.com/search/refined%20sugar"
     }
   },
   "aci-pure-salt-1kg": {
@@ -71,9 +71,9 @@
       "লবণ"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/aci%20pure%20salt",
+      "shwapno": "https://www.shwapno.com/search?q=aci%20pure%20salt",
+      "meenabazar": "https://meenabazaronline.com/search/aci%20pure%20salt"
     }
   },
   "brown-eggs-12pcs": {
@@ -82,9 +82,9 @@
       "ডিম"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/brown%20egg",
+      "shwapno": "https://www.shwapno.com/search?q=brown%20egg",
+      "meenabazar": "https://meenabazaronline.com/search/brown%20egg"
     }
   },
   "broiler-chicken-1kg": {
@@ -93,9 +93,9 @@
       "মুরগি"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/broiler%20chicken",
+      "shwapno": "https://www.shwapno.com/search?q=broiler%20chicken",
+      "meenabazar": "https://meenabazaronline.com/search/broiler%20chicken"
     }
   },
   "sonali-chicken-1kg": {
@@ -104,9 +104,9 @@
       "মুরগি"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/sonali%20chicken",
+      "shwapno": "https://www.shwapno.com/search?q=sonali%20chicken",
+      "meenabazar": "https://meenabazaronline.com/search/sonali%20chicken"
     }
   },
   "beef-regular-1kg": {
@@ -115,9 +115,9 @@
       "গরুর মাংস"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/beef",
+      "shwapno": "https://www.shwapno.com/search?q=beef",
+      "meenabazar": "https://meenabazaronline.com/search/beef"
     }
   },
   "deshi-onion-1kg": {
@@ -126,9 +126,9 @@
       "পেঁয়াজ"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/deshi%20onion",
+      "shwapno": "https://www.shwapno.com/search?q=deshi%20onion",
+      "meenabazar": "https://meenabazaronline.com/search/deshi%20onion"
     }
   },
   "potato-diamond-1kg": {
@@ -137,9 +137,9 @@
       "আলু"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/diamond%20potato",
+      "shwapno": "https://www.shwapno.com/search?q=diamond%20potato",
+      "meenabazar": "https://meenabazaronline.com/search/diamond%20potato"
     }
   },
   "deshi-garlic-1kg": {
@@ -148,9 +148,9 @@
       "রসুন"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/deshi%20garlic",
+      "shwapno": "https://www.shwapno.com/search?q=deshi%20garlic",
+      "meenabazar": "https://meenabazaronline.com/search/deshi%20garlic"
     }
   },
   "green-chili-250g": {
@@ -159,9 +159,9 @@
       "মরিচ"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/green%20chili",
+      "shwapno": "https://www.shwapno.com/search?q=green%20chili",
+      "meenabazar": "https://meenabazaronline.com/search/green%20chili"
     }
   },
   "milk-powder-500g": {
@@ -170,9 +170,9 @@
       "দুধ"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/milk%20powder",
+      "shwapno": "https://www.shwapno.com/search?q=milk%20powder",
+      "meenabazar": "https://meenabazaronline.com/search/milk%20powder"
     }
   },
   "aarong-liquid-milk-1l": {
@@ -181,9 +181,9 @@
       "দুধ"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/aarong%20liquid%20milk",
+      "shwapno": "https://www.shwapno.com/search?q=aarong%20liquid%20milk",
+      "meenabazar": "https://meenabazaronline.com/search/aarong%20liquid%20milk"
     }
   },
   "ispahani-tea-400g": {
@@ -192,9 +192,9 @@
       "চা"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/ispahani%20tea",
+      "shwapno": "https://www.shwapno.com/search?q=ispahani%20tea",
+      "meenabazar": "https://meenabazaronline.com/search/ispahani%20tea"
     }
   },
   "detergent-powder-1kg": {
@@ -202,9 +202,9 @@
       "ডিটারজেন্ট"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/detergent%20powder",
+      "shwapno": "https://www.shwapno.com/search?q=detergent%20powder",
+      "meenabazar": "https://meenabazaronline.com/search/detergent%20powder"
     }
   },
   "vim-dishwash-500ml": {
@@ -212,9 +212,9 @@
       "ডিশওয়াশ"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/vim%20dishwash%20liquid",
+      "shwapno": "https://www.shwapno.com/search?q=vim%20dishwash%20liquid",
+      "meenabazar": "https://meenabazaronline.com/search/vim%20dishwash%20liquid"
     }
   },
   "chinigura-polao-1kg": {
@@ -223,9 +223,9 @@
       "চাল"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/chinigura%20polao%20rice",
+      "shwapno": "https://www.shwapno.com/search?q=chinigura%20polao%20rice",
+      "meenabazar": "https://meenabazaronline.com/search/chinigura%20polao%20rice"
     }
   },
   "br28-rice-5kg": {
@@ -234,9 +234,9 @@
       "চাল"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/br28%20rice",
+      "shwapno": "https://www.shwapno.com/search?q=br28%20rice",
+      "meenabazar": "https://meenabazaronline.com/search/br28%20rice"
     }
   },
   "maida-1kg": {
@@ -245,9 +245,9 @@
       "ময়দা"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/maida%20flour",
+      "shwapno": "https://www.shwapno.com/search?q=maida%20flour",
+      "meenabazar": "https://meenabazaronline.com/search/maida%20flour"
     }
   },
   "mug-dal-1kg": {
@@ -256,9 +256,9 @@
       "ডাল"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/mug%20dal",
+      "shwapno": "https://www.shwapno.com/search?q=mug%20dal",
+      "meenabazar": "https://meenabazaronline.com/search/mug%20dal"
     }
   },
   "chola-boot-1kg": {
@@ -267,9 +267,9 @@
       "ডাল"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/chola%20boot",
+      "shwapno": "https://www.shwapno.com/search?q=chola%20boot",
+      "meenabazar": "https://meenabazaronline.com/search/chola%20boot"
     }
   },
   "chira-1kg": {
@@ -277,9 +277,9 @@
       "চিড়া"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/chira",
+      "shwapno": "https://www.shwapno.com/search?q=chira",
+      "meenabazar": "https://meenabazaronline.com/search/chira"
     }
   },
   "suji-500g": {
@@ -287,9 +287,9 @@
       "সুজি"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/suji",
+      "shwapno": "https://www.shwapno.com/search?q=suji",
+      "meenabazar": "https://meenabazaronline.com/search/suji"
     }
   },
   "soybean-oil-1l": {
@@ -298,9 +298,9 @@
       "তেল"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/soyabean%20oil",
+      "shwapno": "https://www.shwapno.com/search?q=soyabean%20oil",
+      "meenabazar": "https://meenabazaronline.com/search/soyabean%20oil"
     }
   },
   "mustard-oil-1l": {
@@ -309,9 +309,9 @@
       "তেল"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/mustard%20oil",
+      "shwapno": "https://www.shwapno.com/search?q=mustard%20oil",
+      "meenabazar": "https://meenabazaronline.com/search/mustard%20oil"
     }
   },
   "aarong-ghee-400g": {
@@ -320,9 +320,9 @@
       "ঘি"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/aarong%20ghee",
+      "shwapno": "https://www.shwapno.com/search?q=aarong%20ghee",
+      "meenabazar": "https://meenabazaronline.com/search/aarong%20ghee"
     }
   },
   "rice-bran-oil-5l": {
@@ -331,9 +331,9 @@
       "তেল"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/rice%20bran%20oil",
+      "shwapno": "https://www.shwapno.com/search?q=rice%20bran%20oil",
+      "meenabazar": "https://meenabazaronline.com/search/rice%20bran%20oil"
     }
   },
   "ginger-1kg": {
@@ -342,9 +342,9 @@
       "আদা"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/ginger",
+      "shwapno": "https://www.shwapno.com/search?q=ginger",
+      "meenabazar": "https://meenabazaronline.com/search/ginger"
     }
   },
   "tomato-1kg": {
@@ -352,9 +352,9 @@
       "টমেটো"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/tomato",
+      "shwapno": "https://www.shwapno.com/search?q=tomato",
+      "meenabazar": "https://meenabazaronline.com/search/tomato"
     }
   },
   "cucumber-1kg": {
@@ -363,9 +363,9 @@
       "শসা"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/cucumber",
+      "shwapno": "https://www.shwapno.com/search?q=cucumber",
+      "meenabazar": "https://meenabazaronline.com/search/cucumber"
     }
   },
   "eggplant-begun-1kg": {
@@ -374,9 +374,9 @@
       "বেগুন"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/begun",
+      "shwapno": "https://www.shwapno.com/search?q=begun",
+      "meenabazar": "https://meenabazaronline.com/search/begun"
     }
   },
   "lemon-hali": {
@@ -385,9 +385,9 @@
       "লেবু"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/kagzi%20lemon",
+      "shwapno": "https://www.shwapno.com/search?q=kagzi%20lemon",
+      "meenabazar": "https://meenabazaronline.com/search/kagzi%20lemon"
     }
   },
   "turmeric-powder-200g": {
@@ -396,9 +396,9 @@
       "হলুদ"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/turmeric%20powder",
+      "shwapno": "https://www.shwapno.com/search?q=turmeric%20powder",
+      "meenabazar": "https://meenabazaronline.com/search/turmeric%20powder"
     }
   },
   "chili-powder-200g": {
@@ -407,9 +407,9 @@
       "মরিচ গুঁড়া"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/red%20chili%20powder",
+      "shwapno": "https://www.shwapno.com/search?q=red%20chili%20powder",
+      "meenabazar": "https://meenabazaronline.com/search/red%20chili%20powder"
     }
   },
   "cumin-jira-100g": {
@@ -417,9 +417,9 @@
       "জিরা"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/cumin%20jira",
+      "shwapno": "https://www.shwapno.com/search?q=cumin%20jira",
+      "meenabazar": "https://meenabazaronline.com/search/cumin%20jira"
     }
   },
   "rui-fish-1kg": {
@@ -428,9 +428,9 @@
       "রুই মাছ"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/rui%20fish",
+      "shwapno": "https://www.shwapno.com/search?q=rui%20fish",
+      "meenabazar": "https://meenabazaronline.com/search/rui%20fish"
     }
   },
   "pangas-fish-1kg": {
@@ -439,9 +439,9 @@
       "পাঙ্গাস মাছ"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/pangas%20fish",
+      "shwapno": "https://www.shwapno.com/search?q=pangas%20fish",
+      "meenabazar": "https://meenabazaronline.com/search/pangas%20fish"
     }
   },
   "tilapia-fish-1kg": {
@@ -450,9 +450,9 @@
       "তিলাপিয়া মাছ"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/tilapia%20fish",
+      "shwapno": "https://www.shwapno.com/search?q=tilapia%20fish",
+      "meenabazar": "https://meenabazaronline.com/search/tilapia%20fish"
     }
   },
   "ilish-fish-1kg": {
@@ -461,9 +461,9 @@
       "ইলিশ মাছ"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/ilish%20fish",
+      "shwapno": "https://www.shwapno.com/search?q=ilish%20fish",
+      "meenabazar": "https://meenabazaronline.com/search/ilish%20fish"
     }
   },
   "mutton-khashi-1kg": {
@@ -472,9 +472,9 @@
       "খাসির মাংস"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/mutton",
+      "shwapno": "https://www.shwapno.com/search?q=mutton",
+      "meenabazar": "https://meenabazaronline.com/search/mutton"
     }
   },
   "duck-eggs-12pcs": {
@@ -483,9 +483,9 @@
       "ডিম"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/duck%20egg",
+      "shwapno": "https://www.shwapno.com/search?q=duck%20egg",
+      "meenabazar": "https://meenabazaronline.com/search/duck%20egg"
     }
   },
   "condensed-milk-397g": {
@@ -494,9 +494,9 @@
       "দুধ"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/condensed%20milk",
+      "shwapno": "https://www.shwapno.com/search?q=condensed%20milk",
+      "meenabazar": "https://meenabazaronline.com/search/condensed%20milk"
     }
   },
   "aarong-butter-200g": {
@@ -505,9 +505,9 @@
       "মাখন"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/aarong%20butter",
+      "shwapno": "https://www.shwapno.com/search?q=aarong%20butter",
+      "meenabazar": "https://meenabazaronline.com/search/aarong%20butter"
     }
   },
   "maggi-noodles-8pack": {
@@ -516,9 +516,9 @@
       "ম্যাগি"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/maggi%20noodles",
+      "shwapno": "https://www.shwapno.com/search?q=maggi%20noodles",
+      "meenabazar": "https://meenabazaronline.com/search/maggi%20noodles"
     }
   },
   "nescafe-coffee-100g": {
@@ -526,9 +526,9 @@
       "কফি"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/nescafe%20coffee",
+      "shwapno": "https://www.shwapno.com/search?q=nescafe%20coffee",
+      "meenabazar": "https://meenabazaronline.com/search/nescafe%20coffee"
     }
   },
   "energy-biscuit-pack": {
@@ -536,9 +536,9 @@
       "বিস্কুট"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/olympic%20energy%20biscuit",
+      "shwapno": "https://www.shwapno.com/search?q=olympic%20energy%20biscuit",
+      "meenabazar": "https://meenabazaronline.com/search/olympic%20energy%20biscuit"
     }
   },
   "harpic-toilet-500ml": {
@@ -546,9 +546,9 @@
       "হারপিক"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/harpic%20toilet%20cleaner",
+      "shwapno": "https://www.shwapno.com/search?q=harpic%20toilet%20cleaner",
+      "meenabazar": "https://meenabazaronline.com/search/harpic%20toilet%20cleaner"
     }
   },
   "savlon-antiseptic-500ml": {
@@ -556,9 +556,9 @@
       "স্যাভলন"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/savlon%20antiseptic%20liquid",
+      "shwapno": "https://www.shwapno.com/search?q=savlon%20antiseptic%20liquid",
+      "meenabazar": "https://meenabazaronline.com/search/savlon%20antiseptic%20liquid"
     }
   },
   "lifebuoy-soap-3pack": {
@@ -566,9 +566,9 @@
       "সাবান"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/lifebuoy%20soap",
+      "shwapno": "https://www.shwapno.com/search?q=lifebuoy%20soap",
+      "meenabazar": "https://meenabazaronline.com/search/lifebuoy%20soap"
     }
   },
   "pepsodent-200g": {
@@ -576,9 +576,9 @@
       "দাঁতের পাস্টা"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/pepsodent%20toothpaste",
+      "shwapno": "https://www.shwapno.com/search?q=pepsodent%20toothpaste",
+      "meenabazar": "https://meenabazaronline.com/search/pepsodent%20toothpaste"
     }
   },
   "bashundhara-tissue-box": {
@@ -586,9 +586,9 @@
       "টিস্যু"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/bashundhara%20facial%20tissue",
+      "shwapno": "https://www.shwapno.com/search?q=bashundhara%20facial%20tissue",
+      "meenabazar": "https://meenabazaronline.com/search/bashundhara%20facial%20tissue"
     }
   },
   "aci-aerosol-475ml": {
@@ -596,9 +596,9 @@
       "ডিওডোরেন্ট"
     ],
     "stores": {
-      "chaldal": "",
-      "shwapno": "",
-      "meenabazar": ""
+      "chaldal": "https://chaldal.com/search/aci%20aerosol",
+      "shwapno": "https://www.shwapno.com/search?q=aci%20aerosol",
+      "meenabazar": "https://meenabazaronline.com/search/aci%20aerosol"
     }
   }
 }

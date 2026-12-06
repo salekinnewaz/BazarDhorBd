@@ -3,6 +3,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import {
   CrowdPriceReport,
+  PLATFORM_DELIVERY_TIME,
   PlatformId,
   Product,
   ProductSyncMeta,
@@ -288,23 +289,39 @@ export function upsertHistoryPoint(
  * Safety guards: a price of 0, NaN or null is never written. When the scrape
  * fails we keep the previous price and mark the store stale so the UI can
  * show "cached" instead of pretending the value is fresh.
+ *
+ * An offer that is not there is created. The offers are retired when a store
+ * is reached and says it does not stock the product, and a store that starts
+ * stocking it again must be able to say so — otherwise the retirement would
+ * be permanent, and the store's price would never come back even though it
+ * is now being read correctly.
  */
 export function applyStorePrice(
   product: Product,
   platformId: PlatformId,
   scraped: { price: number | null; inStock: boolean; url: string },
 ): { applied: boolean; reason?: string } {
-  const offer = product.platformPrices.find((p) => p.platformId === platformId);
-  if (!offer) {
-    return { applied: false, reason: 'no_matching_platform_offer' };
-  }
-
   if (
     scraped.price === null ||
     !Number.isFinite(scraped.price) ||
     scraped.price <= 0
   ) {
     return { applied: false, reason: 'invalid_price' };
+  }
+
+  let offer = product.platformPrices.find((p) => p.platformId === platformId);
+  if (!offer) {
+    const delivery = PLATFORM_DELIVERY_TIME[platformId];
+    offer = {
+      platformId,
+      price: 0,
+      stock: 'in_stock',
+      deliveryTimeEn: delivery.en,
+      deliveryTimeBn: delivery.bn,
+      productUrl: scraped.url,
+      lastUpdatedMinsAgo: 0,
+    };
+    product.platformPrices.push(offer);
   }
 
   offer.price = Math.round(scraped.price);
@@ -314,6 +331,28 @@ export function applyStorePrice(
     offer.productUrl = scraped.url;
   }
   return { applied: true };
+}
+
+/**
+ * Remove a store's offer from a product.
+ *
+ * An offer is retired when the store was reached and answered that it does
+ * not sell this product. The stored price then belonged to something else —
+ * the seed catalogue filed mustard oil under soybean oil and cumin rice
+ * under BR-28 — and a price the shopper can act on but is wrong about is
+ * worse than no price at all, because it also feeds the average and the
+ * "lowest price" figure.
+ */
+export function retireStoreOffer(
+  product: Product,
+  platformId: PlatformId,
+): { retired: boolean } {
+  const index = product.platformPrices.findIndex(
+    (p) => p.platformId === platformId,
+  );
+  if (index === -1) return { retired: false };
+  product.platformPrices.splice(index, 1);
+  return { retired: true };
 }
 
 export interface AddReportInput {

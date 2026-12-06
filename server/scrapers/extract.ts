@@ -1,5 +1,19 @@
 import { Page } from 'playwright';
 import { ScrapeResult } from '../types';
+import {
+  BRAND_IN_NAME,
+  containsWord,
+  CORE_NOUN_INDEX,
+  GENERIC_CORE_NOUNS,
+  mentionsNoun,
+  mentionsTerm,
+  nounWithSpellings,
+  parseStorefrontSize,
+  PRODUCT_EXCLUSION_WORDS,
+  REQUIRED_NOUNS,
+  scalePriceToPack,
+  separatePieceCount,
+} from './product-nouns';
 
 const BN_DIGIT_MAP: Record<string, string> = {
   '০': '0',
@@ -201,6 +215,31 @@ async function extractFromLdJson(page: Page): Promise<ScrapeResult | null> {
 }
 
 /**
+ * Is this a search-results page rather than a single product's page?
+ *
+ * A search page lists many products, and the JSON-LD on it describes one of
+ * them at a time — Chaldal's grid embeds a `Product` block per card, and the
+ * first one read is whichever card the page happened to render first. That
+ * is not the product we asked for, and the price it carries belongs to a
+ * different pack size. So the page-level JSON strategies are only trusted
+ * on a product's own page.
+ *
+ * Both the URL that was asked for and the URL the page ended up at are
+ * checked. A search page that redirects — to a sign-in wall, to a canonical
+ * product page, to a "did you mean" variant — would otherwise be read as a
+ * product page, and the page-wide scan would then attribute a neighbour's
+ * price to the product we asked for.
+ */
+function isSearchResultsPage(...urls: string[]): boolean {
+  for (const url of urls) {
+    if (!url) continue;
+    if (/\/(search|products\/(?:search|category|listing))\b/i.test(url)) return true;
+    if (/[?&](q|query|search|keyword|searchText)\b/i.test(url)) return true;
+  }
+  return false;
+}
+
+/**
  * Strategy 2 — embedded page-state JSON (`__NEXT_DATA__`, `__APOLLO_STATE__`,
  * `window.__INITIAL_STATE__` and friends).
  */
@@ -254,11 +293,17 @@ async function extractFromProductCards(
   keywords: string[],
   brandTerms: string[] = [],
   packSizeToken = '',
-): Promise<ScrapeResult | null> {
-  if (keywords.length === 0) return null;
+  coreNouns: string[] = [],
+  otherProductNouns: string[] = [],
+  packLabelToken = '',
+  requiredNouns: string[] = [],
+  brandInName: string[] = [],
+  productExclusions: string[] = [],
+): Promise<{ result: ScrapeResult | null; cardsSeen: number }> {
+  if (keywords.length === 0) return { result: null, cardsSeen: 0 };
 
   const payload = await page.evaluate(
-    ({ searchTerms, brands, packToken }) => {
+    ({ searchTerms, brands, packToken, packLabel }) => {
       const BN_MAP: Record<string, string> = {
         '০': '0', '১': '1', '২': '2', '৩': '3', '৪': '4',
         '৫': '5', '৬': '6', '৭': '7', '৮': '8', '৯': '9',
@@ -310,10 +355,14 @@ async function extractFromProductCards(
 
       const results: {
         title: string;
+        rawTitle: string;
         priceText: string;
         mrpText: string | null;
         outOfStock: boolean;
         score: number;
+        packMatched: boolean;
+        rateUnit: string | null;
+        rateQty: number;
       }[] = [];
 
       // Collect every card title first, so each search term's rarity across
@@ -346,7 +395,8 @@ async function extractFromProductCards(
 
       for (const card of cards) {
         const titleEl = card.querySelector(TITLE_SELECTORS.join(', '));
-        const title = (titleEl?.textContent ?? '').trim().toLowerCase();
+        const rawTitle = (titleEl?.textContent ?? '').trim();
+        const title = rawTitle.toLowerCase();
         if (!title) continue;
 
         // Score the card by how *distinctive* its title match is.
@@ -405,24 +455,279 @@ async function extractFromProductCards(
 
         // Pack size must match, otherwise we would be comparing a 5 kg bag
         // with a 10 kg one. Storefronts write the size inconsistently
-        // ("5kg", "5 kg", "5-kg"), so both sides are normalised to "5kg"
-        // before comparison.
+        // ("5kg", "5 kg", "5-kg"), so both sides are normalised before
+        // comparison.
+        //
+        // Every size is reduced to one unit per dimension — grams for
+        // weight, millilitres for volume, pieces for counts — so that a
+        // catalogue pack of "0.5 ml" still matches a shelf label of
+        // "500 ml", and "1 kg" matches "1000 gm". A fractional quantity is
+        // scaled up into the base unit; a whole one is taken as-is.
+        //
+        // The normalisation is written out inline rather than calling a
+        // module-level helper: this function body is serialised and run
+        // inside the browser, where the Node scope does not exist. It is
+        // also written without a named helper of its own, because esbuild
+        // (with `keepNames`) wraps those in a `__name` helper that does not
+        // exist in the page context.
         let packScore = 0;
+        let packMatched = false;
         if (packToken) {
-          // "5 kg", "5kg" and "5-kg" all mean the same pack, so collapse the
-          // separators before comparing.
-          const wanted = packToken.replace(/\s+/g, '').toLowerCase();
-          const haystack = `${slug} ${title}`
-            .replace(/(\d+)\s*-\s*(kg|g|l|ml|pcs|dozen)\b/g, '$1$2')
-            .replace(/\s+/g, '')
-            .toLowerCase();
-          if (haystack.includes(wanted)) packScore = 30;
-          else if (/\d+(kg|g|l|ml|pcs|dozen)/.test(haystack)) {
-            // The card states a pack size, and it is not ours. Comparing a
-            // 150 g pack with a 2 kg product would report a wildly wrong
-            // price, so the card is skipped outright rather than merely
-            // penalised.
-            continue;
+          // The unit is not required to end on a word boundary: the shop
+          // runs its numbers together — "±50 gm700 gm" has no space
+          // between the two sizes — and a plain "\b" would find nothing.
+          // The longer spellings come first so that "gms" is not read as
+          // "g", and a following "s" is ruled out so that "gm" is not
+          // read from "gms".
+          const PACK_RE =
+            /(\d+(?:\.\d+)?)\s*(kgs|kg|gms|gm|g|ltr|litre|liters|l|ml|dozen|doz|pcs|pc|pack|tube|can|box|bottle)/gi;
+          const wanted: string[] = [];
+          const haystack: string[] = [];
+          // The pack *label* names the real size — "340 g pack" — while the
+          // pack *size* names only the container ("1 pack"). The label is
+          // read first because it is the size a shopper means; the
+          // container size only counts as a fallback, and a container word
+          // on its own ("pack", "packet") is not a size at all.
+          const labelFirst = packLabel && /\d/.test(packLabel);
+          const sizeTokens = labelFirst ? [packLabel, packToken] : [packToken, packLabel];
+          let wm: RegExpExecArray | null;
+          for (const token of sizeTokens) {
+            if (!token) continue;
+            PACK_RE.lastIndex = 0;
+            while ((wm = PACK_RE.exec(token)) !== null) {
+              const qty = Number(wm[1]);
+              if (!isFinite(qty)) continue;
+              const unit = wm[2].toLowerCase();
+              if (unit.startsWith('kg')) wanted.push(`${qty * 1000}g`);
+              else if (unit.startsWith('g')) wanted.push(`${qty % 1 === 0 ? qty : qty * 1000}g`);
+              else if (unit.startsWith('ml')) wanted.push(`${qty % 1 === 0 ? qty : qty * 1000}ml`);
+              else if (unit === 'l' || unit.startsWith('ltr') || unit.startsWith('litre')) wanted.push(`${qty * 1000}ml`);
+              else if (unit === 'pcs' || unit === 'pc') wanted.push(`${qty}pcs`);
+              else if (unit === 'dozen' || unit === 'doz') wanted.push(`${qty === 1 ? 12 : qty}pcs`);
+              // A container word is not a size. "1 pack" says nothing about
+              // how much is in the pack, so it can never satisfy a card
+              // that states its own weight — it only ever gets to be a
+              // weak match of last resort.
+              else if (/^(pack|packe?t|tube|can|box|bottle)$/.test(unit)) wanted.push(`${qty}${unit}`);
+            }
+            // A count of pieces may be named with a container word: the
+            // catalogue's "8 pack (496 g)" is eight packets that weigh 496 g
+            // between them, and the shop's card says "8px63g 504gm" — so
+            // the count is a size the card can be matched on.
+            PACK_RE.lastIndex = 0;
+            const COUNT_LABEL_RE = /(\d+)\s*(?:packs?|pcs?|pieces?|bundles?)\b/gi;
+            let cl: RegExpExecArray | null;
+            while ((cl = COUNT_LABEL_RE.exec(token)) !== null) {
+              const qty = Number(cl[1]);
+              if (!isFinite(qty) || qty <= 0) continue;
+              if (wanted.indexOf(`${qty}pcs`) === -1) wanted.push(`${qty}pcs`);
+            }
+          }
+          PACK_RE.lastIndex = 0;
+          // The card's own text is read as well as its title and image slug:
+          // a fish card states its price as "Per 1kg" on a line of its own,
+          // and that line is the size the customer is being quoted for.
+          // A tolerance is not a second size. The shop writes a pack's
+          // legal weight as "397(±)3gm" — three hundred and ninety-seven
+          // grams, give or take three — and a plain scan reads the "3gm"
+          // as a three-gram pack, so the card no longer looks like the
+          // 397 g can the catalogue asks for. The tolerance is folded into
+          // the size it belongs to before anything is read.
+          //
+          // The tolerance is written two ways, and both have to be read:
+          // "397(±)3gm" puts the marker inside the brackets and the amount
+          // outside, and "397(±3)gm" puts the amount inside. Either way the
+          // tolerance and its number go, leaving the weight behind.
+          //
+          // The fold is written out inline rather than as a helper of its
+          // own, because this body is serialised and run inside the
+          // browser, where esbuild's `__name` wrapper does not exist.
+          const cardText = `${slug} ${title} ${(card.textContent ?? '').toLowerCase()}`
+            .replace(/\(\s*[±]\s*\)\s*\d+(?:\.\d+)?/g, '')
+            .replace(/\(\s*[±]\s*\d+(?:\.\d+)?\s*\)/g, '');
+          // The weight *bands* are read from the visible text only. The
+          // image slug spells a band as separate words — "50 gm 1 1 kg" —
+          // and reading it as a size would turn the band's upper end into
+          // a one-kilo pack that the card never claims.
+          const bandText = `${title} ${(card.textContent ?? '').toLowerCase()}`
+            .replace(/\(\s*[±]\s*\)\s*\d+(?:\.\d+)?/g, '')
+            .replace(/\(\s*[±]\s*\d+(?:\.\d+)?\s*\)/g, '');
+          const bandHaystack: string[] = [];
+          // A multi-pack states its piece count with the count run into the
+          // piece weight: "8px63g 504gm" is eight pieces of 63 g, 504 g in
+          // total, and "16px62g 992G" is sixteen of them. The count is what
+          // tells the two apart — both name a Maggi pack and both name a
+          // weight — so it has to be read, or a sixteen-pack passes for the
+          // eight-pack the catalogue asks for.
+          const COUNT_RE = /(\d+)\s*(?:px|pcs|pc|p)\s*(?=\d)|(?<=\d)\s*x\s*(\d+)\s*(?:p\b|pc\b)/gi;
+          let cn: RegExpExecArray | null;
+          while ((cn = COUNT_RE.exec(cardText)) !== null) {
+            const qty = Number(cn[1] ?? cn[2]);
+            if (!isFinite(qty) || qty <= 0) continue;
+            haystack.push(`${qty}pcs`);
+          }
+          let cm: RegExpExecArray | null;
+          while ((cm = PACK_RE.exec(cardText)) !== null) {
+            const qty = Number(cm[1]);
+            if (!isFinite(qty)) continue;
+            const unit = cm[2].toLowerCase();
+            let size = `${qty}${unit}`;
+            if (unit.startsWith('kg')) size = `${qty * 1000}g`;
+            else if (unit.startsWith('g')) {
+              size = qty % 1 === 0 ? `${qty}g` : `${qty * 1000}g`;
+            } else if (unit.startsWith('ml')) {
+              size = qty % 1 === 0 ? `${qty}ml` : `${qty * 1000}ml`;
+            } else if (
+              unit === 'l' ||
+              unit.startsWith('ltr') ||
+              unit.startsWith('litre')
+            ) {
+              size = `${qty * 1000}ml`;
+            } else if (unit === 'pcs' || unit === 'pc') {
+              size = `${qty}pcs`;
+            } else if (unit === 'dozen' || unit === 'doz') {
+              size = qty === 1 ? '12pcs' : `${qty}pcs`;
+            }
+            haystack.push(size);
+            if (bandText.indexOf(cm[0]) !== -1) bandHaystack.push(size);
+          }
+
+          // A fresh fish card names a weight *range* — "Rui Fresh Local
+          // Cultured (1-1.499 kg)" means the fish weighs somewhere between
+          // one and one and a half kilos, and it is quoted per kilo. The
+          // wanted size falls inside such a range, so the range counts as
+          // a match.
+          //
+          // The unit is not required to end on a word boundary: the shop
+          // runs the numbers together — "±50 gm700 gm" is a card whose
+          // two elements have no space between them — and a plain "\b"
+          // would find nothing there.
+          const RANGE_RE =
+            /(\d+(?:\.\d+)?)\s*(?:-\s*(\d+(?:\.\d+)?)\s*)?(kgs|kg|gms|gm|g)/gi;
+          let rm: RegExpExecArray | null;
+          const ranges: Array<{ lo: number; hi: number; unit: string }> = [];
+          while ((rm = RANGE_RE.exec(bandText)) !== null) {
+            const lo = Number(rm[1]);
+            const hi = rm[2] ? Number(rm[2]) : lo;
+            if (!isFinite(lo) || !isFinite(hi)) continue;
+            const unit = rm[3].toLowerCase();
+            const scale = unit.startsWith('kg') ? 1000 : 1;
+            ranges.push({ lo: lo * scale, hi: hi * scale, unit: unit.startsWith('kg') ? 'g' : 'g' });
+          }
+
+          // Chaldal writes the same range with the two ends separated
+          // rather than by a dash: "Whole Hilsha Fish ± 50 gm 1.1 kg" is a
+          // fish weighing between fifty grams and one-and-a-tenth kilos.
+          // The two ends sometimes run into each other with no space at
+          // all — "±50 gm700 gm" — so the second weight may follow the
+          // first unit directly.
+          //
+          // The "±" is what marks the first weight as the *edge* of a
+          // band, and it has to be there for the pair to be read as one.
+          // Two weights side by side without it are two separate weights:
+          // "8px63g 504gm" is a pack whose pieces weigh 63 g each and
+          // 504 g together, not a band from 63 g to 504 g. Read as a band
+          // it would let a pack of a completely different weight pass for
+          // the one the catalogue asks for.
+          //
+          // A trailing word boundary cannot be used: the card runs its
+          // words together, so the second unit is followed by "next" as in
+          // "700 gmnext day". What matters is only that the unit is not
+          // itself cut short, so a following "s" is what is ruled out.
+          const SPAN_RE =
+            /±\s*(\d+(?:\.\d+)?)\s*(kgs|kg|gms|gm|g)(?!s)\s*[^a-z0-9]{0,12}(\d+(?:\.\d+)?)\s*(kgs|kg|gms|gm|g)(?!s)/gi;
+          let sm: RegExpExecArray | null;
+          while ((sm = SPAN_RE.exec(bandText)) !== null) {
+            const first = Number(sm[1]);
+            const second = Number(sm[3]);
+            if (!isFinite(first) || !isFinite(second)) continue;
+            const firstScale = sm[2].toLowerCase().startsWith('kg') ? 1000 : 1;
+            const secondScale = sm[4].toLowerCase().startsWith('kg') ? 1000 : 1;
+            const lo = first * firstScale;
+            const hi = second * secondScale;
+            if (hi <= lo) continue;
+            ranges.push({ lo, hi, unit: 'g' });
+          }
+
+          if (wanted.length > 0) {
+            let hit = false;
+            let bestPack = 0;
+            // A match on a container word — "1 box", "1 can" — says nothing
+            // about how much is in the container, so it is not evidence that
+            // the card's size was checked. Only a real size (a weight, a
+            // volume or a count) verifies the pack. The tissue box is the
+            // product that depends on this: its label ("120 x 2 ply box")
+            // names no size at all, so the only thing to match is the
+            // container, and treating that as verified would widen the
+            // price band on the strength of a word.
+            let sizeVerified = false;
+            for (const w of wanted) {
+              // The visible text is searched first. The image slug spells a
+              // weight band as separate words — "50 gm 1 1 kg" — and
+              // reading "1 kg" out of that would claim a one-kilo pack the
+              // card never offers.
+              if (bandHaystack.indexOf(w) !== -1) {
+                hit = true;
+                sizeVerified = /^(\d+(?:\.\d+)?)(g|ml|pcs)$/.test(w);
+                bestPack = Math.max(bestPack, 30);
+                break;
+              }
+              // The wanted size falls inside a range the card states.
+              const m = w.match(/^(\d+(?:\.\d+)?)(g|ml|pcs)$/);
+              if (m) {
+                const qty = Number(m[1]);
+                const unit = m[2];
+                let tightest: number | null = null;
+                let tightestHi = 0;
+                for (const range of ranges) {
+                  if (range.unit !== unit) continue;
+                  if (qty < range.lo || qty > range.hi) continue;
+                  // The band whose top end is nearest the wanted size is
+                  // the better fit: a one-kilo fish in a 50 gm-1.1 kg band
+                  // is a smaller fish than the same fish in a 50 gm-1.2 kg
+                  // band, and the first is what a shopper asking for a
+                  // kilo means.
+                  if (tightest === null || range.hi < tightestHi) {
+                    tightest = range.hi - range.lo;
+                    tightestHi = range.hi;
+                  }
+                }
+                if (tightest !== null) {
+                  hit = true;
+                  sizeVerified = true;
+                  // The band whose top end is nearest the wanted size is the
+                  // better fit. The shop's hilsha comes in 50 gm-1.1 kg and
+                  // 50 gm-1.2 kg bands, and a one-kilo fish is nearer the
+                  // first, so it is the one a shopper means. The bonus is
+                  // small enough that it can only reorder cards whose names
+                  // match equally well.
+                  let bandPack = 30;
+                  if (tightestHi > 0 && qty > 0) {
+                    bandPack += Math.round(Math.min(1, qty / tightestHi) * 20);
+                  }
+                  bestPack = Math.max(bestPack, bandPack);
+                }
+              }
+              // The image slug is the last resort: it is a mangled record of
+              // the product's own name, but it does carry the size when
+              // nothing else does.
+              if (!hit && haystack.indexOf(w) !== -1) {
+                hit = true;
+                sizeVerified = /^(\d+(?:\.\d+)?)(g|ml|pcs)$/.test(w);
+                bestPack = Math.max(bestPack, 30);
+              }
+              if (hit) break;
+            }
+            if (hit) {
+              packScore = bestPack;
+              packMatched = sizeVerified;
+            } else if (/\d+(kg|g|l|ml|pcs|dozen)/.test(haystack.join(' '))) {
+              // The card states a pack size, and it is not ours. Comparing
+              // a 150 g pack with a 2 kg product would report a wildly
+              // wrong price, so the card is skipped outright rather than
+              // merely penalised.
+              continue;
+            }
           }
         }
 
@@ -502,14 +807,40 @@ async function extractFromProductCards(
           cardClass.includes('outofstock') ||
           cardClass.includes('sold-out') ||
           cardClass.includes('unavailable');
+
+        // A card that quotes a *rate* rather than a pack price says so in
+        // its own price line: "৳60 Per 1kg" is sixty taka a kilo, not
+        // sixty taka for the pack. The unit is read from the price
+        // container's text so that the price can be scaled onto the pack
+        // the catalogue wants.
+        //
+        // The shop writes the unit with a count or without one: "৳60 Per
+        // 1kg" names the weight, and "৳10 Per Piece" names a single piece
+        // without stating "1". A count that is missing means one.
+        const priceContainerText = (priceEl.textContent ?? '')
+          .replace(BENGALI_DIGITS, (d) => BN_MAP[d] ?? d)
+          .replace(/৳/g, ' ')
+          .replace(/,/g, '');
+        const rateMatch = priceContainerText.match(
+          /per\s*(\d+(?:\.\d+)?)?\s*(kgs|kg|gms|gm|g|pcs|pc|piece|pieces|ltr|litre|l|ml)\b/i,
+        );
+        const rateUnit = rateMatch ? rateMatch[2].toLowerCase() : null;
+        const rateQty = !rateMatch ? 0 : rateMatch[1] ? Number(rateMatch[1]) : 1;
+
         results.push({
           title,
+          rawTitle,
           priceText: selling[0].value,
           mrpText:
             struck.length > 0 && struck[0].value !== selling[0].value
               ? struck[0].value
               : null,
           outOfStock: isOutOfStock,
+          packMatched,
+          // The unit the price is quoted per, and how much of it. "Piece"
+          // means the price is already for the whole pack.
+          rateUnit,
+          rateQty,
           // An in-stock card is worth more than a marginally better scoring
           // but unavailable one: the whole point of the scrape is a price
           // the customer can actually buy. The bonus outweighs the brand
@@ -525,7 +856,11 @@ async function extractFromProductCards(
         if (b.score !== a.score) return b.score - a.score;
         return a.title.length - b.title.length;
       });
-      return results;
+      // The number of cards the page held is reported alongside them, so
+      // that "the page had products but none of them was ours" can be told
+      // apart from "the page never rendered a grid at all". The second says
+      // the store is broken; the first says the store does not stock us.
+      return { results, cardsSeen: cards.length };
     },
     {
       // Brand names stay in the term list but are scored at a reduced
@@ -534,24 +869,218 @@ async function extractFromProductCards(
       searchTerms: keywords.map((k) => k.toLowerCase().trim()).filter((k) => k.length > 1),
       brands: brandTerms.map((b) => b.toLowerCase().trim()).filter((b) => b.length > 1),
       packToken: packSizeToken,
+      packLabel: packLabelToken,
     },
   );
 
-  const best = payload[0];
-  if (!best) return null;
+  // The noun gates are applied here, in Node, rather than inside the page.
+  // The rule that tells a run-together name ("MusurDal") apart from a term
+  // buried inside a longer word ("chini" inside "chinigura") needs the
+  // title's capitalisation, and the page's own copy of the rule would have
+  // to be a named helper — which esbuild wraps in a `__name` helper that
+  // does not exist in the page context.
+  const gated = payload.results.filter((card) => {
+    const name = card.rawTitle || card.title;
 
-  const price = parsePrice(best.priceText);
-  if (price === null) return null;
+    // The core noun is the gate: a card that is not the same *kind* of
+    // thing is rejected however well the rest of the name matches.
+    // "Radhuni Fish Curry Masala" is a masala that says "fish", not a
+    // fish; "Rui-Alu-Begun Saver Combo" is a bundle of three things, not
+    // a rui.
+    if (coreNouns.length > 0) {
+      if (!coreNouns.some((noun) => mentionsNoun(name, noun))) return false;
 
-  const mrp = best.mrpText ? parsePrice(best.mrpText) : null;
+      // A card that names our noun *and* another product's noun is a
+      // combination of two products, not ours: "Rui-Alu-Begun Saver Combo
+      // Pack" is a bundle, and "Cp Chicken Chilli Nuggets" is a chicken
+      // snack that happens to say "chilli".
+      //
+      // The storefront's own spelling counts here too, so that a card
+      // naming the product we want is not rejected for using the shop's
+      // word for it.
+      if (
+        otherProductNouns.length > 0 &&
+        otherProductNouns.some((noun) => mentionsNoun(name, noun))
+      ) {
+        return false;
+      }
+    }
+
+    // Some products are a compound of two things — "soybean oil" is oil
+    // made of soybeans, and "rice bran oil" is oil made of rice bran.
+    // Their core noun is the shared word ("oil"), so an item of a
+    // different oil passes the core-noun gate. The distinguishing noun
+    // has to be named as well, or a bottle of canola oil is reported as
+    // the price of soybean oil.
+    //
+    // The storefront's own spelling counts too: the catalogue says "dal"
+    // and the shelf says "Musur Dal" or "Red Lentil", and a check that
+    // insisted on the catalogue's word alone would rule out the very card
+    // that is the product we want.
+    if (requiredNouns.length > 0) {
+      if (!requiredNouns.some((noun) => mentionsNoun(name, noun))) return false;
+    }
+
+    // A product whose name carries the brand has to be that brand: the
+    // shops stock Godrej Hit in the same 475 ml bottle as ACI Aerosol,
+    // and the two have different prices.
+    if (brandInName.length > 0) {
+      if (!brandInName.some((brand) => mentionsTerm(name, brand))) return false;
+    }
+
+    // A word that is part of another product's own name rules a card out
+    // only for the products it actually distinguishes: "paste" is tomato
+    // paste to a shopper looking for tomatoes and toothpaste to one
+    // looking for a tube.
+    for (const word of productExclusions) {
+      if (containsWord(name, word)) return false;
+    }
+
+    // A card that quotes a promotional bundle is quoting the price of more
+    // than one pack. "Maggi Masala Noodles 496gm (Buy2 Get248gm Free)" is
+    // two packs and a gift at twice the price of one, and the size it
+    // names is the size of a single pack — so the size check passes and
+    // the price would be published at double.
+    //
+    // The test is written out inline rather than as a helper of its own,
+    // because this body is serialised and run inside the browser, where
+    // esbuild's `__name` wrapper does not exist.
+    //
+    // The shop capitalises the first word — "Buy2 Get248gm Free" — so the
+    // match has to ignore case.
+    //
+    // The gift may be named before the word "free" — "2 pack free" — so
+    // the count and the container word have to be allowed between.
+    if (
+      /buy\s*\d/i.test(name) ||
+      /get\s*\d+\s*\w*\s*free/i.test(name) ||
+      /\b\d+\s*free\b/i.test(name) ||
+      /free\s*pack/i.test(name) ||
+      /\b\d+\s*(?:pack|packs|pcs|pieces?|bottle|bottles|kg|gm|g)\s+free\b/i.test(
+        name,
+      )
+    ) {
+      return false;
+    }
+
+    return true;
+  });
+
+  const best = gated[0];
+  if (!best) return { result: null, cardsSeen: payload.cardsSeen };
+
+  const quotedPrice = parsePrice(best.priceText);
+  if (quotedPrice === null) return { result: null, cardsSeen: payload.cardsSeen };
+
+  const quotedMrp = best.mrpText ? parsePrice(best.mrpText) : null;
+
+  /**
+   * A card that quotes a rate rather than a pack price.
+   *
+   * Shwapno sells loose rice and vegetables by weight: the card reads
+   * "BR 28 Rice Loose Kg — ৳60 Per 1kg" with a weight selector beside it.
+   * The ৳60 is a kilo's price, and the catalogue asks for a five-kilo bag,
+   * so the rate has to be multiplied by five before it can be compared
+   * with anything. Reporting the ৳60 as the price of a five-kilo bag is how
+   * a bag of rice ends up listed at a fifth of the going rate.
+   *
+   * A card that says "Per Piece" is quoting the price of one piece. That is
+   * the price of the whole pack when the catalogue wants a bundle of
+   * pieces, and the price of a single piece when the catalogue wants a
+   * count of separate ones — a hali of four lemons, sold at ৳10 each.
+   */
+  const pieceCount = wantedPieceCount(packLabelToken);
+  const rateSize = rateToSize(best.rateUnit, best.rateQty, pieceCount);
+  const wantedSize = wantedPackSize(packSizeToken, packLabelToken);
+
+  const price = scalePriceToPack(quotedPrice, rateSize, wantedSize);
+  const mrp = quotedMrp === null ? null : scalePriceToPack(quotedMrp, rateSize, wantedSize);
 
   return {
-    price,
-    claimedMrp: mrp !== null && mrp > price ? mrp : null,
-    inStock: !best.outOfStock,
-    url: page.url(),
-    scrapedAt: new Date().toISOString(),
+    result: {
+      price,
+      claimedMrp: mrp !== null && mrp > price ? mrp : null,
+      inStock: !best.outOfStock,
+      url: page.url(),
+      scrapedAt: new Date().toISOString(),
+      // The card's own pack size was checked and matched. This is stronger
+      // evidence than the price band, so a card that names the right product
+      // at the right size is trusted even when its price sits outside the
+      // band — a one-kilo hilsha really does cost more than the half-kilo
+      // fish the reference prices were taken from.
+      packVerified: best.packMatched,
+    },
+    cardsSeen: payload.cardsSeen,
   };
+}
+
+/**
+ * The size a card's price is quoted per, read from its own price line.
+ *
+ * "Per 1kg" is a weight, "Per 500gm" is a smaller weight, and "Per Piece"
+ * is a price for one piece.
+ *
+ * A piece is not always a size that can be scaled. When the catalogue
+ * wants a *bundle* of pieces — three bars of soap, a dozen eggs — the shop
+ * quotes the price of the bundle, and a "per piece" line on such a card is
+ * already the price of the whole pack. But when the catalogue wants a
+ * count of *individual* pieces — a hali of four lemons — the shop quotes
+ * the price of one lemon, and the count has to be multiplied in.
+ *
+ * Which of the two it is cannot be told from the card alone, so the
+ * catalogue's own pack decides: `wantedPieceCount` is set only when the
+ * catalogue is asking for a number of separate pieces.
+ */
+function rateToSize(
+  unit: string | null | undefined,
+  qty: number,
+  wantedPieceCount: number,
+): { qty: number; unit: string } | null {
+  if (!unit || !Number.isFinite(qty) || qty <= 0) return null;
+  const size = parseStorefrontSize(`${qty}${unit}`);
+  if (!size) return null;
+  // A price quoted "per piece" is the price of the whole pack, unless the
+  // catalogue is asking for a number of separate pieces.
+  if (size.unit === 'pcs' && wantedPieceCount <= 0) return null;
+  return size;
+}
+
+/**
+ * The pack the catalogue is asking for, in the same units the prices are
+ * compared in.
+ *
+ * The pack label is read first, because the label names the real size
+ * ("397 g can", "250 g pack") while the pack size may name only the
+ * container ("1 can"). A label that carries no size at all leaves the pack
+ * size to answer.
+ */
+function wantedPackSize(
+  packSize: string,
+  packLabel?: string,
+): { qty: number; unit: string } {
+  const fromLabel = parseStorefrontSize(packLabel);
+  if (fromLabel) return fromLabel;
+  const fromSize = parseStorefrontSize(packSize);
+  if (fromSize) return fromSize;
+  return { qty: 0, unit: '' };
+}
+
+/**
+ * The number of separate pieces the catalogue is asking for, if it is
+ * asking for a count of pieces at all.
+ *
+ * "4 pcs (1 hali)" is four individual lemons, and a shop that quotes ৳10
+ * per piece has quoted the price of one lemon — the count has to be
+ * multiplied in, or the hali is listed at a quarter of its price.
+ *
+ * A label that counts pieces of a *bundle* — "3 pcs bundle" of soap, "12
+ * pcs (1 doz)" of eggs — is not the same thing. Those are sold as a pack,
+ * and the shop's price is already for the whole pack. The difference is
+ * the word "bundle" or the word "doz", which says the pieces are sold
+ * together.
+ */
+function wantedPieceCount(packLabel?: string): number {
+  return separatePieceCount(packLabel);
 }
 
 /**
@@ -677,9 +1206,14 @@ async function extractFromDom(page: Page): Promise<ScrapeResult | null> {
     }
 
     // Also look for an MRP sibling of a price node (e.g. "৳120 ৳140").
-    // Containers that were already read structurally are skipped: their
-    // `textContent` concatenates the selling price and the MRP into one
-    // string ("329379"), which would parse as a single bogus number.
+    //
+    // The pair is read from the price node's *siblings*, never from the
+    // parent's whole text. A product card's info container holds the
+    // delivery time, the title, the pack size and the price all together,
+    // so reading the parent as one string turns "Delivery 1-2 hours
+    // Olympic Energy Plus Biscuit 350gm 45 Per Piece" into a price of 1
+    // (from "1-2") and an MRP of 350 (from the pack size). Only an
+    // element that is itself a price can contribute an MRP here.
     const priceNodes = Array.from(
       document.querySelectorAll('[class*="price"], [class*="Price"]'),
     );
@@ -691,25 +1225,46 @@ async function extractFromDom(page: Page): Promise<ScrapeResult | null> {
         const parentClass = parent.className.toString().toLowerCase();
         if (parentClass.includes('price')) continue;
       }
-      const parentText = (parent.textContent ?? '')
+      // The sibling must be a price element of its own.
+      const siblings = Array.from(parent.children).filter(
+        (child) =>
+          child !== el &&
+          (child.matches('[class*="price"], [class*="Price"]') ||
+            child.querySelector('[class*="price"], [class*="Price"]') !== null),
+      );
+      if (siblings.length === 0) continue;
+
+      const own = (el.textContent ?? '')
         .replace(BENGALI_DIGITS, (d) => BN_MAP[d] ?? d)
         .replace(/৳/g, '')
-        .replace(/,/g, ' ')
+        .replace(/,/g, '')
         .trim();
-      const nums = parentText.match(/\d+(?:\.\d+)?/g);
-      if (nums && nums.length >= 2) {
-        const values = nums
-          .map(Number)
-          .filter((n) => n > 0)
-          .sort((a, b) => a - b);
-        if (values.length >= 2) {
-          candidates.push({
-            text: String(values[0]),
-            mrp: String(values[values.length - 1]),
-            struck: false,
-          });
-        }
+      const ownNum = own.match(/(\d+(?:\.\d+)?)/);
+      if (!ownNum) continue;
+
+      const siblingTexts: string[] = [];
+      for (const sibling of siblings) {
+        const text = (sibling.textContent ?? '')
+          .replace(BENGALI_DIGITS, (d) => BN_MAP[d] ?? d)
+          .replace(/৳/g, '')
+          .replace(/,/g, '')
+          .trim();
+        const m = text.match(/(\d+(?:\.\d+)?)/);
+        if (m) siblingTexts.push(m[1]);
       }
+      if (siblingTexts.length === 0) continue;
+
+      const selling = Number(ownNum[1]);
+      const others = siblingTexts
+        .map(Number)
+        .filter((n) => Number.isFinite(n) && n > selling);
+      if (others.length === 0) continue;
+
+      candidates.push({
+        text: String(selling),
+        mrp: String(Math.max(...others)),
+        struck: false,
+      });
     }
 
     const bodyText = (document.body?.textContent ?? '').replace(
@@ -789,6 +1344,24 @@ export interface PriceBand {
 }
 
 /**
+ * A wider acceptance band, for a price whose pack size was checked against
+ * the product's own.
+ *
+ * The reference prices for a product are a snapshot, and a shop may sell the
+ * same thing in a different size — a fish by weight rather than by the
+ * kilogram the catalogue asks for. Such a price can be several times the
+ * reference, so the band is opened up. It is not removed: a price far below
+ * the reference is still a mis-read.
+ */
+export function widenBand(band: PriceBand | null): PriceBand | null {
+  if (!band) return null;
+  return {
+    min: Math.max(1, Math.floor(band.min / 2)),
+    max: Math.ceil(band.max * 4) + 200,
+  };
+}
+
+/**
  * Build a generous acceptance band around the product's reference price.
  * A scraped price must fall inside this band to be trusted.
  */
@@ -802,7 +1375,19 @@ export function buildPriceBand(referencePrices: number[]): PriceBand | null {
 
   // Between a third and three times the reference, plus an absolute floor so
   // very cheap items still accept a wide range.
-  const min = Math.max(1, Math.floor(reference / 3));
+  //
+  // The band never rules out a price that is already among the references:
+  // a reference price is, by definition, a price the product is known to
+  // cost, so excluding it would reject a correct scrape. A kilo of garlic
+  // is quoted at ৳45 by the wholesale-style store and at ৳235 by the
+  // grocery apps, and the band has to admit both.
+  //
+  // The shops do not always quote the same unit. Meena Bazar sells garlic
+  // and chillies by the kilogram while the grocery apps quote a one-kilo
+  // bag, so the references for those products mix a per-kilo price with a
+  // per-bag one. The lowest reference is therefore the true floor, and the
+  // average is not a safe floor at all.
+  const min = Math.max(1, Math.floor(low * 0.9), Math.floor(reference / 6));
   const max = Math.ceil(reference * 3) + 100;
   return { min, max };
 }
@@ -827,6 +1412,20 @@ export interface ProductMatch {
   brands: string[];
   /** Pack size token as it appears in a product slug, e.g. "5 kg". */
   packSize: string;
+  /**
+   * The full pack label, e.g. "397 g can". The unit base alone can be a
+   * container — "1 can", "1 jar", "1 tube" — and says nothing about the
+   * weight, so the label is what carries the size the store prints.
+   */
+  packLabel?: string;
+  /**
+   * The nouns that say what the product *is*, as opposed to the qualifiers
+   * that describe it. An item that mentions none of these is a different
+   * product, however many of the keywords it happens to share.
+   */
+  coreNouns?: string[];
+  /** The catalogue id of the product being matched. */
+  productId?: string;
 }
 
 /**
@@ -846,9 +1445,58 @@ export async function extractProduct(
   band: PriceBand | null = null,
   match: ProductMatch = { keywords: [], brands: [], packSize: '' },
 ): Promise<ScrapeResult> {
-  const strategies: Array<[string, () => Promise<ScrapeResult | null>]> = [
-    ['ld+json', () => extractFromLdJson(page)],
-    ['embedded-json', () => extractFromEmbeddedJson(page)],
+  const coreNouns = match.coreNouns ?? [];
+  const productId = match.productId ?? '';
+
+  // The nouns that name a different product. A card that mentions one of
+  // them alongside our own noun is a combination of two products, not ours.
+  const otherProductNouns: string[] = [];
+  for (const [noun, owners] of CORE_NOUN_INDEX) {
+    if (coreNouns.includes(noun)) continue;
+    if (GENERIC_CORE_NOUNS.has(noun)) continue;
+    // A noun that is part of one of our own nouns is not another
+    // product's noun: "rice bran oil" says "rice", but so does "rice bran".
+    const ownNouns = [...coreNouns, ...(REQUIRED_NOUNS[productId] ?? [])];
+    if (ownNouns.some((own) => own.includes(noun) && own !== noun)) continue;
+    let allOther = true;
+    for (const owner of owners) {
+      if (owner === productId) {
+        allOther = false;
+        break;
+      }
+    }
+    if (allOther) otherProductNouns.push(noun);
+  }
+
+  // On a search page the page-level JSON describes whichever product the
+  // grid rendered first, not the one we asked for, so those strategies are
+  // skipped and the per-card extraction below is the only one that can
+  // tell the products apart.
+  const isSearchPage = isSearchResultsPage(page.url(), url);
+
+  /**
+   * Every strategy reports the same shape: the price it found, if any, and
+   * how many product cards the page held. The card count is what tells a
+   * store that does not stock the product apart from a store whose grid
+   * never rendered.
+   */
+  type StrategyOutcome = {
+    result: ScrapeResult | null;
+    cardsSeen: number;
+  };
+  const strategies: Array<[string, () => Promise<StrategyOutcome>]> = [
+    ...(isSearchPage
+      ? []
+      : ([
+          [
+            'ld+json',
+            async () => ({ result: await extractFromLdJson(page), cardsSeen: 0 }),
+          ],
+          [
+            'embedded-json',
+            async () => ({ result: await extractFromEmbeddedJson(page), cardsSeen: 0 }),
+          ],
+        ] as Array<[string, () => Promise<StrategyOutcome>]>)),
     ...(match.keywords.length > 0
       ? ([
           [
@@ -859,25 +1507,58 @@ export async function extractProduct(
                 match.keywords,
                 match.brands,
                 match.packSize,
+                coreNouns,
+                otherProductNouns,
+                match.packLabel ?? '',
+                (REQUIRED_NOUNS[match.productId ?? ''] ?? []).flatMap(nounWithSpellings),
+                BRAND_IN_NAME[match.productId ?? ''] ?? [],
+                PRODUCT_EXCLUSION_WORDS[match.productId ?? ''] ?? [],
               ),
           ],
-        ] as Array<[string, () => Promise<ScrapeResult | null>]>)
+        ] as Array<[string, () => Promise<StrategyOutcome>]>)
       : []),
-    ['dom', () => extractFromDom(page)],
+    // The page-wide scan reads whichever price appears first, and on a
+    // search grid that is a product we did not ask for — Chaldal's header
+    // renders a cart badge using the same `price` class as a real product.
+    // So on a search page the per-card strategy above is the only one that
+    // can attribute a price to the right product.
+    ...(isSearchPage
+      ? []
+      : ([
+          ['dom', async () => ({ result: await extractFromDom(page), cardsSeen: 0 })],
+        ] as Array<[string, () => Promise<StrategyOutcome>]>)),
   ];
 
   const errors: string[] = [];
+  // How many product cards the page held. A page that rendered a grid of
+  // products but none of them was ours says the store does not stock this
+  // product; a page that rendered no grid at all says the store is broken.
+  // The two have to be told apart, because only the first may retire a
+  // stored price.
+  let cardsSeen = 0;
   for (const [name, run] of strategies) {
     try {
-      const result = await run();
+      const { result, cardsSeen: seen } = await run();
+      if (seen > cardsSeen) cardsSeen = seen;
       if (result && result.price !== null) {
-        if (!isPricePlausible(result.price, band)) {
+        // A card whose own pack size was checked and matched is trusted
+        // over a wider range. The band is built from reference prices, and
+        // those may have been taken for a different size of the same
+        // product: the hilsha's reference price is the half-kilo fish at
+        // ৳1,190, while the one-kilo fish the catalogue asks for really
+        // does cost ৳3,990. The card has already been checked for the
+        // product's name and its core noun, so the pack check is stronger
+        // evidence than the band — but the band is not abandoned, because
+        // a card that names the right product at the right size and still
+        // costs a fifth of the reference price is a mis-read, not a
+        // different pack size.
+        if (!isPricePlausible(result.price, result.packVerified ? widenBand(band) : band)) {
           errors.push(
             `${name}: price ${result.price} outside plausible range ${band?.min}–${band?.max}`,
           );
           continue;
         }
-        return { ...result, url: result.url || url };
+        return { ...result, url: result.url || url, cardsSeen };
       }
       errors.push(`${name}: no price found`);
     } catch (err) {
@@ -891,5 +1572,6 @@ export async function extractProduct(
     url,
     scrapedAt: new Date().toISOString(),
     error: errors.join(' | '),
+    cardsSeen,
   };
 }

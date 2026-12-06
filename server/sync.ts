@@ -10,14 +10,15 @@ import {
   persist,
   publishPublicSnapshot,
   rescaleHistoryTcbRate,
+  retireStoreOffer,
   upsertHistoryPoint,
 } from './db';
 import { closeBrowser, createSession } from './scrapers/browser';
 import { buildPriceBand, ProductMatch } from './scrapers/extract';
 import { scrapeChaldal } from './scrapers/chaldal';
-import { scrapeMeenaBazar } from './scrapers/meenabazar';
+import { scrapeMeenaBazar, meenaBazarCoreNouns } from './scrapers/meenabazar';
 import { scrapeShwapno } from './scrapers/shwapno';
-import { scrapeTcb, toPackRange, refreshLabelRate } from './scrapers/tcb';
+import { scrapeTcb, toPackRange, refreshLabelRate, WEIGHT_UNIT_BASES } from './scrapers/tcb';
 import { mergeCrowdReportsInto } from './supabase-reports';
 import { Product, StoreId, SyncSummary, UrlMap } from './types';
 
@@ -86,6 +87,45 @@ const STORE_TO_PLATFORM: Record<StoreId, string> = {
  * parsing artefact than a genuine market move.
  */
 export const DEVIATION_WARNING_THRESHOLD = 0.7;
+
+/**
+ * How many times a store may fail in a row before the sync stops asking it.
+ *
+ * A storefront that is down, blocked or restructured answers every query
+ * with an empty page, and each attempt is slow. Five failures in a row is
+ * far more likely to be a broken store than five products that happen not
+ * to be on the shelf, so the store is set aside for the rest of the run
+ * rather than being asked again for every remaining product.
+ */
+export const STORE_FAILURE_CIRCUIT = 5;
+
+/**
+ * Whether a failed scrape is a *definitive* answer.
+ *
+ * A page that rendered a grid of products but held none of ours says the
+ * store does not sell this product. A page that rendered no grid at all
+ * says the store is broken — Chaldal's search backend answers every query
+ * with an empty page — and a page that never loaded says nothing. Only the
+ * first kind of failure may retire a stored offer; the others must keep
+ * it, because the price may still be right.
+ *
+ * A retired offer has to be retired for a good reason: a stored price
+ * whose product page points at a different product — mustard oil filed
+ * under soybean oil, cumin rice filed under BR-28 — is worse than no price
+ * at all, because it is a price the shopper can act on and be misled by.
+ */
+export function isDefinitiveMiss(result: {
+  error?: string;
+  cardsSeen?: number;
+}): boolean {
+  if (result.error === 'unmapped') return false;
+  // The store was unreachable or the page could not be read.
+  if (/timeout|timed out|net::|ECONN|abort|navigation|networking/i.test(result.error ?? '')) {
+    return false;
+  }
+  // The page was read and it held products — just not ours.
+  return (result.cardsSeen ?? 0) > 0;
+}
 
 /**
  * Split a brand label into individual brand terms.
@@ -171,6 +211,26 @@ export interface SyncOptions {
   skipTcb?: boolean;
 }
 
+/**
+ * The pack size a storefront should be asked for, as it is written.
+ *
+ * The catalogue states a weight pack in kilograms whatever the unit label
+ * says — a 250 g pack of chillies carries a quantity of 0.25 and a label of
+ * "g" — so the quantity of a weight pack is already its weight in
+ * kilograms. Writing that quantity out with the label would ask the shop
+ * for "0.25 g" of chillies, and a price quoted against a quarter of a
+ * gram is meaningless.
+ *
+ * The pack label is the storefront's own wording for the same size ("250 g
+ * pack"), and it is passed alongside so that a scraper which reads the
+ * label can recover the size without having to guess.
+ */
+export function packSizeToken(product: Product): string {
+  const base = product.unitBaseEn.toLowerCase();
+  if (WEIGHT_UNIT_BASES.has(base)) return `${product.unitQuantity} kg`;
+  return `${product.unitQuantity} ${product.unitBaseEn}`;
+}
+
 export async function runSync(options: SyncOptions = {}): Promise<SyncSummary> {
   const startedAt = new Date();
   const summary: SyncSummary = {
@@ -201,6 +261,13 @@ export async function runSync(options: SyncOptions = {}): Promise<SyncSummary> {
   }
 
   summary.productsAttempted = targets.length;
+
+  // How many times in a row each store has failed to answer.
+  const consecutiveFailures: Record<string, number> = {
+    chaldal: 0,
+    shwapno: 0,
+    meenabazar: 0,
+  };
 
   if (targets.length === 0) {
     summary.finishedAt = new Date().toISOString();
@@ -302,7 +369,7 @@ export async function runSync(options: SyncOptions = {}): Promise<SyncSummary> {
     }
 
     // ---- Store scrapes ----
-    for (const product of targets) {
+    for (const [index, product] of targets.entries()) {
       const entry = urlMap[product.id];
       if (!entry) {
         summary.skipped.push(product.id);
@@ -336,12 +403,40 @@ export async function runSync(options: SyncOptions = {}): Promise<SyncSummary> {
           splitBrandTerms(product.brandEn, product.brandBn),
           `${product.nameEn} ${product.nameBn}`,
         ),
-        packSize: `${product.unitQuantity} ${product.unitBaseEn}`,
+        packSize: packSizeToken(product),
+        packLabel: product.packLabelEn,
+        coreNouns: meenaBazarCoreNouns(product.id, product.searchKeywords),
+        productId: product.id,
       };
 
       for (const storeId of ['chaldal', 'shwapno', 'meenabazar'] as StoreId[]) {
         const url = entry.stores?.[storeId] ?? '';
         const platformId = STORE_TO_PLATFORM[storeId];
+
+        // A store that has failed several times in a row is not going to
+        // answer for the next product either. Chaldal's search backend was
+        // returning an empty page for every query, and each attempt cost
+        // three navigations and a twelve-second wait — so a single broken
+        // store stretched a full sync from minutes to hours and held up the
+        // two stores that were working.
+        //
+        // After this many consecutive failures the store is left alone for
+        // the rest of the run. Its previous prices are kept, which is what
+        // the "stale" flag says they are.
+        if (consecutiveFailures[storeId] >= STORE_FAILURE_CIRCUIT) {
+          stores[storeId] = {
+            storeId,
+            state: 'cached',
+            price: null,
+            inStock: true,
+            url,
+            scrapedAt: new Date().toISOString(),
+            error: 'skipped: store unreachable',
+            stale: true,
+          };
+          summary.skipped.push(`${product.id}:${storeId}`);
+          continue;
+        }
 
         if (!url) {
           // No URL pasted yet — record it cleanly and keep the previous price.
@@ -386,6 +481,7 @@ export async function runSync(options: SyncOptions = {}): Promise<SyncSummary> {
             store: storeId,
             error: result.error ?? 'price_not_found',
           });
+          consecutiveFailures[storeId] = (consecutiveFailures[storeId] ?? 0) + 1;
           stores[storeId] = {
             storeId,
             state: 'cached',
@@ -396,9 +492,31 @@ export async function runSync(options: SyncOptions = {}): Promise<SyncSummary> {
             error: result.error ?? 'price_not_found',
             stale: true,
           };
+          if (consecutiveFailures[storeId] === STORE_FAILURE_CIRCUIT) {
+            console.warn(
+              `[sync] ${storeId} failed ${STORE_FAILURE_CIRCUIT} times in a row — ` +
+                'skipping it for the rest of this run.',
+            );
+          }
+
+          // The store was reached and said it does not sell this product, so
+          // the price we were holding belonged to something else and is
+          // retired rather than kept. A store that merely failed to answer
+          // keeps its price, because the price may still be right.
+          if (!options.dryRun && isDefinitiveMiss(result)) {
+            const retired = retireStoreOffer(product, platformId as never);
+            if (retired.retired) {
+              productChanged = true;
+              console.log(
+                `[sync] ${product.id}/${storeId}: retired the stored offer — ` +
+                  'the store does not sell this product.',
+              );
+            }
+          }
           continue;
         }
 
+        consecutiveFailures[storeId] = 0;
         summary.storesScraped += 1;
 
         // Sudden-deviation guard: a price that moved more than 70% against the
@@ -462,6 +580,18 @@ export async function runSync(options: SyncOptions = {}): Promise<SyncSummary> {
       if (productChanged) {
         summary.productsUpdated += 1;
       }
+
+      // Each product's outcome is logged as it happens. A sync that runs
+      // for the better part of an hour is otherwise silent from start to
+      // finish, which leaves no way to tell a slow scrape from a hung one.
+      const live = Object.values(stores).filter(
+        (s) => (s as { state?: string }).state === 'live',
+      ).length;
+      console.log(
+        `[sync] ${String(index + 1).padStart(2)}/${targets.length} ` +
+          `${product.id} — ${live}/${Object.keys(stores).length} stores live` +
+          (productChanged ? ' (updated)' : ''),
+      );
     }
   } finally {
     await close();
