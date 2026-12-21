@@ -11957,11 +11957,11 @@
         },
         {
           "platformId": "meenaclick",
-          "price": 155,
+          "price": 145,
           "stock": "in_stock",
           "deliveryTimeEn": "2–4 hrs",
           "deliveryTimeBn": "২–৪ ঘণ্টা",
-          "productUrl": "https://meenabazaronline.com/product/Begun[brinjalTal]Bulk",
+          "productUrl": "https://meenabazaronline.com/product/Begun[brinjalLong]Bulk",
           "lastUpdatedMinsAgo": 0
         },
         {
@@ -12250,7 +12250,7 @@
         {
           "date": "2026-12-21",
           "dateBn": "২১ ডিসে",
-          "onlineAvg": 106,
+          "onlineAvg": 104,
           "localBazar": 67,
           "tcbRate": 60
         }
@@ -12308,11 +12308,11 @@
         },
         {
           "platformId": "meenaclick",
-          "price": 40,
+          "price": 44,
           "stock": "in_stock",
           "deliveryTimeEn": "2–4 hrs",
           "deliveryTimeBn": "২–৪ ঘণ্টা",
-          "productUrl": "https://meenabazaronline.com/product/LemonElachiPcs",
+          "productUrl": "https://meenabazaronline.com/product/Lemon[kagojiLemonCitron]Pcs",
           "lastUpdatedMinsAgo": 0
         },
         {
@@ -12601,7 +12601,7 @@
         {
           "date": "2026-12-21",
           "dateBn": "২১ ডিসে",
-          "onlineAvg": 44,
+          "onlineAvg": 45,
           "localBazar": 34,
           "tcbRate": 25
         }
@@ -19637,7 +19637,7 @@
   ],
   "syncMeta": {
     "miniket-rice-5kg": {
-      "lastSyncedAt": "2026-12-21T10:05:13.058Z",
+      "lastSyncedAt": "2026-12-21T17:32:03.114Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -19645,7 +19645,7 @@
           "price": null,
           "inStock": false,
           "url": "https://chaldal.com/search/miniket%20rice",
-          "scrapedAt": "2026-12-21T10:04:51.848Z",
+          "scrapedAt": "2026-12-21T17:31:44.627Z",
           "error": "product-cards: no price found",
           "stale": true
         },
@@ -19656,7 +19656,7 @@
           "claimedMrp": 490,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=miniket%20rice",
-          "scrapedAt": "2026-12-21T10:04:57.852Z",
+          "scrapedAt": "2026-12-21T17:31:50.571Z",
           "stale": false
         },
         "meenabazar": {
@@ -19666,13 +19666,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/TeerPremiumMiniketRice5kg",
-          "scrapedAt": "2026-12-21T10:05:10.399Z",
+          "scrapedAt": "2026-12-21T17:32:01.196Z",
           "stale": false
         }
       }
     },
     "nazirshail-rice-5kg": {
-      "lastSyncedAt": "2026-12-21T10:05:48.010Z",
+      "lastSyncedAt": "2026-12-21T17:33:25.512Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -19680,8 +19680,8 @@
           "price": null,
           "inStock": false,
           "url": "https://chaldal.com/search/nazirshail%20rice",
-          "scrapedAt": "2026-12-21T10:05:27.292Z",
-          "error": "product-cards: no price found",
+          "scrapedAt": "2026-12-21T17:33:06.189Z",
+          "error": "chaldal: page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://chaldal.com/search/nazirshail%20rice\", waiting until \"domcontentloaded\"\n",
           "stale": true
         },
         "shwapno": {
@@ -19691,7 +19691,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=nazirshail%20rice",
-          "scrapedAt": "2026-12-21T10:05:33.332Z",
+          "scrapedAt": "2026-12-21T17:33:11.481Z",
           "stale": false
         },
         "meenabazar": {
@@ -19701,22 +19701,22 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/AciPurePremiumNajirRice5kg",
-          "scrapedAt": "2026-12-21T10:05:45.436Z",
+          "scrapedAt": "2026-12-21T17:33:22.960Z",
           "stale": false
         }
       }
     },
     "soybean-oil-5l": {
-      "lastSyncedAt": "2026-12-21T10:06:36.966Z",
+      "lastSyncedAt": "2026-12-21T17:35:08.034Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
           "state": "cached",
           "price": null,
           "inStock": false,
-          "url": "https://chaldal.com/search/soybean%20oil",
-          "scrapedAt": "2026-12-21T10:06:14.871Z",
-          "error": "product-cards: no price found",
+          "url": "https://chaldal.com/search/soyabean%20oil",
+          "scrapedAt": "2026-12-21T17:34:47.057Z",
+          "error": "chaldal: page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"https://chaldal.com/search/soybean%20oil\", waiting until \"domcontentloaded\"\n",
           "stale": true
         },
         "shwapno": {
@@ -19726,7 +19726,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=soyabean%20oil",
-          "scrapedAt": "2026-12-21T10:06:20.577Z",
+          "scrapedAt": "2026-12-21T17:34:52.387Z",
           "stale": false
         },
         "meenabazar": {
@@ -19736,13 +19736,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/STARSHIP-FORTIFIED-SOYABEAN-OIL-PET-5LTR",
-          "scrapedAt": "2026-12-21T10:06:34.890Z",
+          "scrapedAt": "2026-12-21T17:35:05.479Z",
           "stale": false
         }
       }
     },
     "atta-2kg": {
-      "lastSyncedAt": "2026-12-21T10:07:12.062Z",
+      "lastSyncedAt": "2026-12-21T17:35:43.569Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -19750,7 +19750,7 @@
           "price": null,
           "inStock": false,
           "url": "https://chaldal.com/search/whole%20wheat%20atta",
-          "scrapedAt": "2026-12-21T10:06:51.176Z",
+          "scrapedAt": "2026-12-21T17:35:22.254Z",
           "error": "product-cards: no price found",
           "stale": true
         },
@@ -19761,7 +19761,7 @@
           "claimedMrp": 130,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=whole%20wheat%20atta",
-          "scrapedAt": "2026-12-21T10:06:57.515Z",
+          "scrapedAt": "2026-12-21T17:35:28.014Z",
           "stale": false
         },
         "meenabazar": {
@@ -19771,13 +19771,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/TeerWholeWheatAtta2kg",
-          "scrapedAt": "2026-12-21T10:07:10.249Z",
+          "scrapedAt": "2026-12-21T17:35:40.621Z",
           "stale": false
         }
       }
     },
     "deshi-moshur-dal-1kg": {
-      "lastSyncedAt": "2026-12-21T10:08:26.086Z",
+      "lastSyncedAt": "2026-12-21T17:36:56.472Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -19785,7 +19785,7 @@
           "price": null,
           "inStock": false,
           "url": "https://chaldal.com/search/masoor%20dal",
-          "scrapedAt": "2026-12-21T10:08:04.207Z",
+          "scrapedAt": "2026-12-21T17:36:35.703Z",
           "error": "product-cards: no price found",
           "stale": true
         },
@@ -19796,7 +19796,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=moshur%20dal",
-          "scrapedAt": "2026-12-21T10:08:10.670Z",
+          "scrapedAt": "2026-12-21T17:36:40.827Z",
           "stale": false
         },
         "meenabazar": {
@@ -19806,13 +19806,13 @@
           "claimedMrp": 130,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/PUSTI-DESHI-RED-LENTILS-1KG",
-          "scrapedAt": "2026-12-21T10:08:24.150Z",
+          "scrapedAt": "2026-12-21T17:36:54.904Z",
           "stale": false
         }
       }
     },
     "refined-sugar-1kg": {
-      "lastSyncedAt": "2026-12-21T10:08:45.879Z",
+      "lastSyncedAt": "2026-12-21T17:37:15.463Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -19820,7 +19820,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/refined%20sugar",
-          "scrapedAt": "2026-12-21T10:08:26.086Z",
+          "scrapedAt": "2026-12-21T17:36:56.472Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -19831,7 +19831,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=refined%20sugar",
-          "scrapedAt": "2026-12-21T10:08:29.637Z",
+          "scrapedAt": "2026-12-21T17:36:59.322Z",
           "stale": false
         },
         "meenabazar": {
@@ -19841,13 +19841,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/TeerSugarPack1kg",
-          "scrapedAt": "2026-12-21T10:08:43.533Z",
+          "scrapedAt": "2026-12-21T17:37:12.832Z",
           "stale": false
         }
       }
     },
     "aci-pure-salt-1kg": {
-      "lastSyncedAt": "2026-12-21T10:09:02.967Z",
+      "lastSyncedAt": "2026-12-21T17:37:31.454Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -19855,7 +19855,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/aci%20pure%20salt",
-          "scrapedAt": "2026-12-21T10:08:45.879Z",
+          "scrapedAt": "2026-12-21T17:37:15.463Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -19866,7 +19866,7 @@
           "claimedMrp": 42,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=aci%20pure%20salt",
-          "scrapedAt": "2026-12-21T10:08:48.620Z",
+          "scrapedAt": "2026-12-21T17:37:18.495Z",
           "stale": false
         },
         "meenabazar": {
@@ -19876,13 +19876,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/AciVacuamSalt1kg",
-          "scrapedAt": "2026-12-21T10:09:00.569Z",
+          "scrapedAt": "2026-12-21T17:37:29.807Z",
           "stale": false
         }
       }
     },
     "brown-eggs-12pcs": {
-      "lastSyncedAt": "2026-12-21T10:09:21.224Z",
+      "lastSyncedAt": "2026-12-21T17:37:49.743Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -19890,7 +19890,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/brown%20egg",
-          "scrapedAt": "2026-12-21T10:09:02.967Z",
+          "scrapedAt": "2026-12-21T17:37:31.454Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -19901,7 +19901,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=brown%20egg",
-          "scrapedAt": "2026-12-21T10:09:06.351Z",
+          "scrapedAt": "2026-12-21T17:37:34.237Z",
           "stale": false
         },
         "meenabazar": {
@@ -19911,13 +19911,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/FarmFreshParagonBrownEgg12pcs",
-          "scrapedAt": "2026-12-21T10:09:18.871Z",
+          "scrapedAt": "2026-12-21T17:37:47.786Z",
           "stale": false
         }
       }
     },
     "broiler-chicken-1kg": {
-      "lastSyncedAt": "2026-12-21T10:09:39.232Z",
+      "lastSyncedAt": "2026-12-21T17:38:06.841Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -19925,7 +19925,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/broiler%20chicken",
-          "scrapedAt": "2026-12-21T10:09:21.224Z",
+          "scrapedAt": "2026-12-21T17:37:49.743Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -19936,7 +19936,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=broiler%20chicken",
-          "scrapedAt": "2026-12-21T10:09:23.946Z",
+          "scrapedAt": "2026-12-21T17:37:52.338Z",
           "stale": false
         },
         "meenabazar": {
@@ -19946,13 +19946,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/BroilerChickenWithoutSkin",
-          "scrapedAt": "2026-12-21T10:09:36.352Z",
+          "scrapedAt": "2026-12-21T17:38:04.227Z",
           "stale": false
         }
       }
     },
     "sonali-chicken-1kg": {
-      "lastSyncedAt": "2026-12-21T10:09:56.927Z",
+      "lastSyncedAt": "2026-12-21T17:38:24.650Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -19960,7 +19960,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/sonali%20chicken",
-          "scrapedAt": "2026-12-21T10:09:39.232Z",
+          "scrapedAt": "2026-12-21T17:38:06.841Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -19970,7 +19970,7 @@
           "price": null,
           "inStock": false,
           "url": "https://www.shwapno.com/search?q=sonali%20chicken",
-          "scrapedAt": "2026-12-21T10:09:41.889Z",
+          "scrapedAt": "2026-12-21T17:38:09.410Z",
           "error": "product-cards: no price found",
           "stale": true
         },
@@ -19981,13 +19981,13 @@
           "claimedMrp": null,
           "inStock": false,
           "url": "https://meenabazaronline.com/product/ChickenDeshiSonaliSmall",
-          "scrapedAt": "2026-12-21T10:09:55.335Z",
+          "scrapedAt": "2026-12-21T17:38:22.609Z",
           "stale": false
         }
       }
     },
     "beef-regular-1kg": {
-      "lastSyncedAt": "2026-12-21T10:10:15.933Z",
+      "lastSyncedAt": "2026-12-21T17:38:44.408Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -19995,7 +19995,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/beef",
-          "scrapedAt": "2026-12-21T10:09:56.927Z",
+          "scrapedAt": "2026-12-21T17:38:24.650Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20006,7 +20006,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=beef",
-          "scrapedAt": "2026-12-21T10:09:59.771Z",
+          "scrapedAt": "2026-12-21T17:38:27.286Z",
           "stale": false
         },
         "meenabazar": {
@@ -20015,14 +20015,14 @@
           "price": null,
           "inStock": false,
           "url": "https://meenabazaronline.com/search/beef",
-          "scrapedAt": "2026-12-21T10:10:15.933Z",
+          "scrapedAt": "2026-12-21T17:38:44.408Z",
           "error": "product-cards: no price found",
           "stale": true
         }
       }
     },
     "deshi-onion-1kg": {
-      "lastSyncedAt": "2026-12-21T10:10:34.809Z",
+      "lastSyncedAt": "2026-12-21T17:39:03.401Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20030,7 +20030,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/deshi%20onion",
-          "scrapedAt": "2026-12-21T10:10:15.934Z",
+          "scrapedAt": "2026-12-21T17:38:44.409Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20041,7 +20041,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=deshi%20onion",
-          "scrapedAt": "2026-12-21T10:10:18.612Z",
+          "scrapedAt": "2026-12-21T17:38:46.987Z",
           "stale": false
         },
         "meenabazar": {
@@ -20051,13 +20051,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/Onion-Local-Bulk-Regular",
-          "scrapedAt": "2026-12-21T10:10:32.954Z",
+          "scrapedAt": "2026-12-21T17:39:00.602Z",
           "stale": false
         }
       }
     },
     "potato-diamond-1kg": {
-      "lastSyncedAt": "2026-12-21T10:10:51.211Z",
+      "lastSyncedAt": "2026-12-21T17:39:20.919Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20065,7 +20065,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/diamond%20potato",
-          "scrapedAt": "2026-12-21T10:10:34.809Z",
+          "scrapedAt": "2026-12-21T17:39:03.401Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20075,7 +20075,7 @@
           "price": null,
           "inStock": false,
           "url": "https://www.shwapno.com/search?q=diamond%20potato",
-          "scrapedAt": "2026-12-21T10:10:37.802Z",
+          "scrapedAt": "2026-12-21T17:39:06.079Z",
           "error": "product-cards: no price found",
           "stale": true
         },
@@ -20086,13 +20086,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/PotatoSeasonal(New)Bulk",
-          "scrapedAt": "2026-12-21T10:10:49.317Z",
+          "scrapedAt": "2026-12-21T17:39:18.536Z",
           "stale": false
         }
       }
     },
     "deshi-garlic-1kg": {
-      "lastSyncedAt": "2026-12-21T10:11:06.783Z",
+      "lastSyncedAt": "2026-12-21T17:39:36.657Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20100,7 +20100,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/deshi%20garlic",
-          "scrapedAt": "2026-12-21T10:10:51.211Z",
+          "scrapedAt": "2026-12-21T17:39:20.919Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20111,7 +20111,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=deshi%20garlic",
-          "scrapedAt": "2026-12-21T10:10:54.091Z",
+          "scrapedAt": "2026-12-21T17:39:23.492Z",
           "stale": false
         },
         "meenabazar": {
@@ -20121,13 +20121,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/GarlicIndiaBulk",
-          "scrapedAt": "2026-12-21T10:11:05.109Z",
+          "scrapedAt": "2026-12-21T17:39:34.935Z",
           "stale": false
         }
       }
     },
     "green-chili-250g": {
-      "lastSyncedAt": "2026-12-21T10:11:25.747Z",
+      "lastSyncedAt": "2026-12-21T17:39:56.444Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20135,7 +20135,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/green%20chili",
-          "scrapedAt": "2026-12-21T10:11:06.784Z",
+          "scrapedAt": "2026-12-21T17:39:36.657Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20146,7 +20146,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=green%20chili",
-          "scrapedAt": "2026-12-21T10:11:09.499Z",
+          "scrapedAt": "2026-12-21T17:39:39.338Z",
           "stale": false
         },
         "meenabazar": {
@@ -20156,13 +20156,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/GreenChiliLocalBulk",
-          "scrapedAt": "2026-12-21T10:11:23.840Z",
+          "scrapedAt": "2026-12-21T17:39:54.161Z",
           "stale": false
         }
       }
     },
     "milk-powder-500g": {
-      "lastSyncedAt": "2026-12-21T10:11:46.268Z",
+      "lastSyncedAt": "2026-12-21T17:40:16.648Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20170,7 +20170,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/milk%20powder",
-          "scrapedAt": "2026-12-21T10:11:25.747Z",
+          "scrapedAt": "2026-12-21T17:39:56.445Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20181,7 +20181,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=milk%20powder",
-          "scrapedAt": "2026-12-21T10:11:28.502Z",
+          "scrapedAt": "2026-12-21T17:39:59.868Z",
           "stale": false
         },
         "meenabazar": {
@@ -20191,13 +20191,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/DiplomaInsFullCreMilkPowderPoly500gm",
-          "scrapedAt": "2026-12-21T10:11:44.018Z",
+          "scrapedAt": "2026-12-21T17:40:15.078Z",
           "stale": false
         }
       }
     },
     "aarong-liquid-milk-1l": {
-      "lastSyncedAt": "2026-12-21T10:12:04.254Z",
+      "lastSyncedAt": "2026-12-21T17:40:38.179Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20205,7 +20205,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/aarong%20liquid%20milk",
-          "scrapedAt": "2026-12-21T10:11:46.268Z",
+          "scrapedAt": "2026-12-21T17:40:16.649Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20216,7 +20216,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=aarong%20liquid%20milk",
-          "scrapedAt": "2026-12-21T10:11:48.955Z",
+          "scrapedAt": "2026-12-21T17:40:19.268Z",
           "stale": false
         },
         "meenabazar": {
@@ -20226,13 +20226,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/AarongLiquidMilk1ltr",
-          "scrapedAt": "2026-12-21T10:12:02.748Z",
+          "scrapedAt": "2026-12-21T17:40:35.441Z",
           "stale": false
         }
       }
     },
     "ispahani-tea-400g": {
-      "lastSyncedAt": "2026-12-21T10:12:21.504Z",
+      "lastSyncedAt": "2026-12-21T17:40:54.617Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20240,7 +20240,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/ispahani%20tea",
-          "scrapedAt": "2026-12-21T10:12:04.254Z",
+          "scrapedAt": "2026-12-21T17:40:38.179Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20251,7 +20251,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=ispahani%20tea",
-          "scrapedAt": "2026-12-21T10:12:06.961Z",
+          "scrapedAt": "2026-12-21T17:40:40.794Z",
           "stale": false
         },
         "meenabazar": {
@@ -20261,13 +20261,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/Ispahani-Blender-Ch-Pre-Black-Tea-Bib-400gm",
-          "scrapedAt": "2026-12-21T10:12:19.353Z",
+          "scrapedAt": "2026-12-21T17:40:51.936Z",
           "stale": false
         }
       }
     },
     "detergent-powder-1kg": {
-      "lastSyncedAt": "2026-12-21T10:12:40.256Z",
+      "lastSyncedAt": "2026-12-21T17:41:13.851Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20275,7 +20275,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/detergent%20powder",
-          "scrapedAt": "2026-12-21T10:12:21.505Z",
+          "scrapedAt": "2026-12-21T17:40:54.618Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20286,7 +20286,7 @@
           "claimedMrp": 200,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=detergent%20powder",
-          "scrapedAt": "2026-12-21T10:12:24.337Z",
+          "scrapedAt": "2026-12-21T17:40:57.241Z",
           "stale": false
         },
         "meenabazar": {
@@ -20295,14 +20295,14 @@
           "price": null,
           "inStock": false,
           "url": "https://meenabazaronline.com/search/detergent%20powder",
-          "scrapedAt": "2026-12-21T10:12:40.255Z",
+          "scrapedAt": "2026-12-21T17:41:13.850Z",
           "error": "product-cards: no price found",
           "stale": true
         }
       }
     },
     "vim-dishwash-500ml": {
-      "lastSyncedAt": "2026-12-21T10:12:56.893Z",
+      "lastSyncedAt": "2026-12-21T17:41:30.621Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20310,7 +20310,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/vim%20dishwash%20liquid",
-          "scrapedAt": "2026-12-21T10:12:40.256Z",
+          "scrapedAt": "2026-12-21T17:41:13.851Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20321,7 +20321,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=vim%20dishwash%20liquid",
-          "scrapedAt": "2026-12-21T10:12:43.283Z",
+          "scrapedAt": "2026-12-21T17:41:16.512Z",
           "stale": false
         },
         "meenabazar": {
@@ -20331,13 +20331,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/D-CARE-LIQ-DISHWASH-BOT-500ML-B1G1-250ML",
-          "scrapedAt": "2026-12-21T10:12:54.609Z",
+          "scrapedAt": "2026-12-21T17:41:28.513Z",
           "stale": false
         }
       }
     },
     "chinigura-polao-1kg": {
-      "lastSyncedAt": "2026-12-21T10:13:13.394Z",
+      "lastSyncedAt": "2026-12-21T17:41:46.914Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20345,7 +20345,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/chinigura%20polao%20rice",
-          "scrapedAt": "2026-12-21T10:12:56.893Z",
+          "scrapedAt": "2026-12-21T17:41:30.621Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20356,7 +20356,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=chinigura%20polao%20rice",
-          "scrapedAt": "2026-12-21T10:12:59.616Z",
+          "scrapedAt": "2026-12-21T17:41:33.239Z",
           "stale": false
         },
         "meenabazar": {
@@ -20366,13 +20366,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/ChashiChiniguraAromaticRicePack1kg",
-          "scrapedAt": "2026-12-21T10:13:11.564Z",
+          "scrapedAt": "2026-12-21T17:41:44.516Z",
           "stale": false
         }
       }
     },
     "br28-rice-5kg": {
-      "lastSyncedAt": "2026-12-21T10:13:35.588Z",
+      "lastSyncedAt": "2026-12-21T17:42:06.236Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20380,7 +20380,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/br28%20rice",
-          "scrapedAt": "2026-12-21T10:13:13.394Z",
+          "scrapedAt": "2026-12-21T17:41:46.915Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20391,7 +20391,7 @@
           "claimedMrp": 310,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=br28%20rice",
-          "scrapedAt": "2026-12-21T10:13:19.076Z",
+          "scrapedAt": "2026-12-21T17:41:49.519Z",
           "stale": false
         },
         "meenabazar": {
@@ -20400,14 +20400,14 @@
           "price": null,
           "inStock": false,
           "url": "https://meenabazaronline.com/search/br28%20rice",
-          "scrapedAt": "2026-12-21T10:13:35.587Z",
+          "scrapedAt": "2026-12-21T17:42:06.236Z",
           "error": "product-cards: no price found",
           "stale": true
         }
       }
     },
     "maida-1kg": {
-      "lastSyncedAt": "2026-12-21T10:13:51.516Z",
+      "lastSyncedAt": "2026-12-21T17:42:22.177Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20415,7 +20415,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/maida%20flour",
-          "scrapedAt": "2026-12-21T10:13:35.588Z",
+          "scrapedAt": "2026-12-21T17:42:06.236Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20426,7 +20426,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=maida%20flour",
-          "scrapedAt": "2026-12-21T10:13:38.360Z",
+          "scrapedAt": "2026-12-21T17:42:08.857Z",
           "stale": false
         },
         "meenabazar": {
@@ -20436,13 +20436,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/TeerMaidaPack1kg",
-          "scrapedAt": "2026-12-21T10:13:49.442Z",
+          "scrapedAt": "2026-12-21T17:42:19.261Z",
           "stale": false
         }
       }
     },
     "mug-dal-1kg": {
-      "lastSyncedAt": "2026-12-21T10:14:11.819Z",
+      "lastSyncedAt": "2026-12-21T17:42:42.626Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20450,7 +20450,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/mug%20dal",
-          "scrapedAt": "2026-12-21T10:13:51.516Z",
+          "scrapedAt": "2026-12-21T17:42:22.177Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20461,7 +20461,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=mug%20dal",
-          "scrapedAt": "2026-12-21T10:13:54.241Z",
+          "scrapedAt": "2026-12-21T17:42:24.762Z",
           "stale": false
         },
         "meenabazar": {
@@ -20471,13 +20471,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/MooghDalPremiumBulk",
-          "scrapedAt": "2026-12-21T10:14:08.931Z",
+          "scrapedAt": "2026-12-21T17:42:40.021Z",
           "stale": false
         }
       }
     },
     "chola-boot-1kg": {
-      "lastSyncedAt": "2026-12-21T10:14:28.811Z",
+      "lastSyncedAt": "2026-12-21T17:42:58.994Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20485,7 +20485,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/chola%20boot",
-          "scrapedAt": "2026-12-21T10:14:11.819Z",
+          "scrapedAt": "2026-12-21T17:42:42.627Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20496,7 +20496,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=chola%20boot",
-          "scrapedAt": "2026-12-21T10:14:14.548Z",
+          "scrapedAt": "2026-12-21T17:42:45.256Z",
           "stale": false
         },
         "meenabazar": {
@@ -20506,13 +20506,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/Chola(ChickPeas)Peeled1kgPack",
-          "scrapedAt": "2026-12-21T10:14:26.871Z",
+          "scrapedAt": "2026-12-21T17:42:56.548Z",
           "stale": false
         }
       }
     },
     "chira-1kg": {
-      "lastSyncedAt": "2026-12-21T10:14:43.459Z",
+      "lastSyncedAt": "2026-12-21T17:43:13.966Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20520,7 +20520,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/chira",
-          "scrapedAt": "2026-12-21T10:14:28.811Z",
+          "scrapedAt": "2026-12-21T17:42:58.994Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20530,7 +20530,7 @@
           "price": null,
           "inStock": false,
           "url": "https://www.shwapno.com/search?q=chira",
-          "scrapedAt": "2026-12-21T10:14:31.514Z",
+          "scrapedAt": "2026-12-21T17:43:01.589Z",
           "error": "product-cards: no price found",
           "stale": true
         },
@@ -20540,14 +20540,14 @@
           "price": null,
           "inStock": false,
           "url": "https://meenabazaronline.com/search/chira",
-          "scrapedAt": "2026-12-21T10:14:43.458Z",
+          "scrapedAt": "2026-12-21T17:43:13.965Z",
           "error": "product-cards: no price found",
           "stale": true
         }
       }
     },
     "suji-500g": {
-      "lastSyncedAt": "2026-12-21T10:14:59.829Z",
+      "lastSyncedAt": "2026-12-21T17:43:28.248Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20555,7 +20555,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/suji",
-          "scrapedAt": "2026-12-21T10:14:43.459Z",
+          "scrapedAt": "2026-12-21T17:43:13.966Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20566,7 +20566,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=suji",
-          "scrapedAt": "2026-12-21T10:14:47.196Z",
+          "scrapedAt": "2026-12-21T17:43:17.043Z",
           "stale": false
         },
         "meenabazar": {
@@ -20576,13 +20576,13 @@
           "claimedMrp": 48,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/AciPureSujiPack500gm",
-          "scrapedAt": "2026-12-21T10:14:56.958Z",
+          "scrapedAt": "2026-12-21T17:43:26.513Z",
           "stale": false
         }
       }
     },
     "soybean-oil-1l": {
-      "lastSyncedAt": "2026-12-21T10:15:16.982Z",
+      "lastSyncedAt": "2026-12-21T17:43:45.292Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20590,7 +20590,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/soyabean%20oil",
-          "scrapedAt": "2026-12-21T10:14:59.830Z",
+          "scrapedAt": "2026-12-21T17:43:28.249Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20601,7 +20601,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=soyabean%20oil",
-          "scrapedAt": "2026-12-21T10:15:02.701Z",
+          "scrapedAt": "2026-12-21T17:43:30.874Z",
           "stale": false
         },
         "meenabazar": {
@@ -20610,14 +20610,14 @@
           "price": null,
           "inStock": false,
           "url": "https://meenabazaronline.com/search/soyabean%20oil",
-          "scrapedAt": "2026-12-21T10:15:16.982Z",
+          "scrapedAt": "2026-12-21T17:43:45.292Z",
           "error": "product-cards: no price found",
           "stale": true
         }
       }
     },
     "mustard-oil-1l": {
-      "lastSyncedAt": "2026-12-21T10:15:37.204Z",
+      "lastSyncedAt": "2026-12-21T17:44:04.707Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20625,7 +20625,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/mustard%20oil",
-          "scrapedAt": "2026-12-21T10:15:16.982Z",
+          "scrapedAt": "2026-12-21T17:43:45.293Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20636,7 +20636,7 @@
           "claimedMrp": 380,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=mustard%20oil",
-          "scrapedAt": "2026-12-21T10:15:19.787Z",
+          "scrapedAt": "2026-12-21T17:43:47.964Z",
           "stale": false
         },
         "meenabazar": {
@@ -20646,13 +20646,13 @@
           "claimedMrp": 380,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/RadhuniMustardOil1ltr",
-          "scrapedAt": "2026-12-21T10:15:34.941Z",
+          "scrapedAt": "2026-12-21T17:44:03.197Z",
           "stale": false
         }
       }
     },
     "aarong-ghee-400g": {
-      "lastSyncedAt": "2026-12-21T10:15:54.171Z",
+      "lastSyncedAt": "2026-12-21T17:44:19.612Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20660,7 +20660,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/aarong%20ghee",
-          "scrapedAt": "2026-12-21T10:15:37.205Z",
+          "scrapedAt": "2026-12-21T17:44:04.707Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20671,7 +20671,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=aarong%20ghee",
-          "scrapedAt": "2026-12-21T10:15:39.878Z",
+          "scrapedAt": "2026-12-21T17:44:07.298Z",
           "stale": false
         },
         "meenabazar": {
@@ -20681,13 +20681,13 @@
           "claimedMrp": 820,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/PranPremiumGhee400gm",
-          "scrapedAt": "2026-12-21T10:15:52.263Z",
+          "scrapedAt": "2026-12-21T17:44:17.321Z",
           "stale": false
         }
       }
     },
     "rice-bran-oil-5l": {
-      "lastSyncedAt": "2026-12-21T10:16:11.646Z",
+      "lastSyncedAt": "2026-12-21T17:44:37.098Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20695,7 +20695,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/rice%20bran%20oil",
-          "scrapedAt": "2026-12-21T10:15:54.171Z",
+          "scrapedAt": "2026-12-21T17:44:19.612Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20706,7 +20706,7 @@
           "claimedMrp": 1185,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=rice%20bran%20oil",
-          "scrapedAt": "2026-12-21T10:15:56.995Z",
+          "scrapedAt": "2026-12-21T17:44:22.440Z",
           "stale": false
         },
         "meenabazar": {
@@ -20716,13 +20716,13 @@
           "claimedMrp": 1210,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/AciNutrilifeRiceBranOil5ltr",
-          "scrapedAt": "2026-12-21T10:16:08.923Z",
+          "scrapedAt": "2026-12-21T17:44:34.406Z",
           "stale": false
         }
       }
     },
     "ginger-1kg": {
-      "lastSyncedAt": "2026-12-21T10:16:27.358Z",
+      "lastSyncedAt": "2026-12-21T17:44:51.941Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20730,7 +20730,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/ginger",
-          "scrapedAt": "2026-12-21T10:16:11.646Z",
+          "scrapedAt": "2026-12-21T17:44:37.098Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20741,7 +20741,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=ginger",
-          "scrapedAt": "2026-12-21T10:16:14.356Z",
+          "scrapedAt": "2026-12-21T17:44:39.699Z",
           "stale": false
         },
         "meenabazar": {
@@ -20751,13 +20751,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/GingerChinaBulk",
-          "scrapedAt": "2026-12-21T10:16:24.663Z",
+          "scrapedAt": "2026-12-21T17:44:49.061Z",
           "stale": false
         }
       }
     },
     "tomato-1kg": {
-      "lastSyncedAt": "2026-12-21T10:16:43.182Z",
+      "lastSyncedAt": "2026-12-21T17:45:06.785Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20765,7 +20765,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/tomato",
-          "scrapedAt": "2026-12-21T10:16:27.359Z",
+          "scrapedAt": "2026-12-21T17:44:51.941Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20776,7 +20776,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=tomato",
-          "scrapedAt": "2026-12-21T10:16:30.366Z",
+          "scrapedAt": "2026-12-21T17:44:54.573Z",
           "stale": false
         },
         "meenabazar": {
@@ -20785,14 +20785,14 @@
           "price": null,
           "inStock": false,
           "url": "https://meenabazaronline.com/search/tomato",
-          "scrapedAt": "2026-12-21T10:16:43.181Z",
+          "scrapedAt": "2026-12-21T17:45:06.784Z",
           "error": "product-cards: no price found",
           "stale": true
         }
       }
     },
     "cucumber-1kg": {
-      "lastSyncedAt": "2026-12-21T10:16:58.706Z",
+      "lastSyncedAt": "2026-12-21T17:45:21.411Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20800,7 +20800,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/cucumber",
-          "scrapedAt": "2026-12-21T10:16:43.182Z",
+          "scrapedAt": "2026-12-21T17:45:06.785Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20811,7 +20811,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=cucumber",
-          "scrapedAt": "2026-12-21T10:16:45.968Z",
+          "scrapedAt": "2026-12-21T17:45:09.463Z",
           "stale": false
         },
         "meenabazar": {
@@ -20821,13 +20821,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/Shosha[cucumber]Bulk",
-          "scrapedAt": "2026-12-21T10:16:56.043Z",
+          "scrapedAt": "2026-12-21T17:45:19.111Z",
           "stale": false
         }
       }
     },
     "eggplant-begun-1kg": {
-      "lastSyncedAt": "2026-12-21T10:17:14.139Z",
+      "lastSyncedAt": "2026-12-21T17:45:36.148Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20835,7 +20835,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/begun",
-          "scrapedAt": "2026-12-21T10:16:58.706Z",
+          "scrapedAt": "2026-12-21T17:45:21.411Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20846,23 +20846,23 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=begun",
-          "scrapedAt": "2026-12-21T10:17:01.365Z",
+          "scrapedAt": "2026-12-21T17:45:23.998Z",
           "stale": false
         },
         "meenabazar": {
           "storeId": "meenabazar",
           "state": "live",
-          "price": 155,
+          "price": 145,
           "claimedMrp": null,
           "inStock": true,
-          "url": "https://meenabazaronline.com/product/Begun[brinjalTal]Bulk",
-          "scrapedAt": "2026-12-21T10:17:11.492Z",
+          "url": "https://meenabazaronline.com/product/Begun[brinjalLong]Bulk",
+          "scrapedAt": "2026-12-21T17:45:34.145Z",
           "stale": false
         }
       }
     },
     "lemon-hali": {
-      "lastSyncedAt": "2026-12-21T10:17:28.623Z",
+      "lastSyncedAt": "2026-12-21T17:45:51.492Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20870,7 +20870,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/kagzi%20lemon",
-          "scrapedAt": "2026-12-21T10:17:14.139Z",
+          "scrapedAt": "2026-12-21T17:45:36.148Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20881,23 +20881,23 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=kagzi%20lemon",
-          "scrapedAt": "2026-12-21T10:17:16.795Z",
+          "scrapedAt": "2026-12-21T17:45:38.746Z",
           "stale": false
         },
         "meenabazar": {
           "storeId": "meenabazar",
           "state": "live",
-          "price": 40,
+          "price": 44,
           "claimedMrp": null,
           "inStock": true,
-          "url": "https://meenabazaronline.com/product/LemonElachiPcs",
-          "scrapedAt": "2026-12-21T10:17:27.024Z",
+          "url": "https://meenabazaronline.com/product/Lemon[kagojiLemonCitron]Pcs",
+          "scrapedAt": "2026-12-21T17:45:48.996Z",
           "stale": false
         }
       }
     },
     "turmeric-powder-200g": {
-      "lastSyncedAt": "2026-12-21T10:17:44.590Z",
+      "lastSyncedAt": "2026-12-21T17:46:06.817Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20905,7 +20905,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/turmeric%20powder",
-          "scrapedAt": "2026-12-21T10:17:28.623Z",
+          "scrapedAt": "2026-12-21T17:45:51.493Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20916,7 +20916,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=turmeric%20powder",
-          "scrapedAt": "2026-12-21T10:17:31.442Z",
+          "scrapedAt": "2026-12-21T17:45:54.553Z",
           "stale": false
         },
         "meenabazar": {
@@ -20926,13 +20926,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/RadhuniTurmericPowder200gm",
-          "scrapedAt": "2026-12-21T10:17:42.245Z",
+          "scrapedAt": "2026-12-21T17:46:05.045Z",
           "stale": false
         }
       }
     },
     "chili-powder-200g": {
-      "lastSyncedAt": "2026-12-21T10:18:02.824Z",
+      "lastSyncedAt": "2026-12-21T17:46:23.519Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20940,7 +20940,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/red%20chili%20powder",
-          "scrapedAt": "2026-12-21T10:17:44.590Z",
+          "scrapedAt": "2026-12-21T17:46:06.817Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20950,7 +20950,7 @@
           "price": null,
           "inStock": false,
           "url": "https://www.shwapno.com/search?q=red%20chili%20powder",
-          "scrapedAt": "2026-12-21T10:17:47.339Z",
+          "scrapedAt": "2026-12-21T17:46:09.542Z",
           "error": "product-cards: no price found",
           "stale": true
         },
@@ -20961,13 +20961,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/CHEFS-CHOICE-CHILI-POWDER-200GM",
-          "scrapedAt": "2026-12-21T10:18:00.943Z",
+          "scrapedAt": "2026-12-21T17:46:21.953Z",
           "stale": false
         }
       }
     },
     "cumin-jira-100g": {
-      "lastSyncedAt": "2026-12-21T10:18:19.314Z",
+      "lastSyncedAt": "2026-12-21T17:46:40.471Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -20975,7 +20975,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/cumin%20jira",
-          "scrapedAt": "2026-12-21T10:18:02.825Z",
+          "scrapedAt": "2026-12-21T17:46:23.519Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -20986,7 +20986,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=cumin%20jira",
-          "scrapedAt": "2026-12-21T10:18:05.624Z",
+          "scrapedAt": "2026-12-21T17:46:26.227Z",
           "stale": false
         },
         "meenabazar": {
@@ -20996,13 +20996,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/CuminBlack(KaliJira)100gPk",
-          "scrapedAt": "2026-12-21T10:18:17.232Z",
+          "scrapedAt": "2026-12-21T17:46:37.978Z",
           "stale": false
         }
       }
     },
     "rui-fish-1kg": {
-      "lastSyncedAt": "2026-12-21T10:18:36.283Z",
+      "lastSyncedAt": "2026-12-21T17:46:56.913Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -21010,7 +21010,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/rui%20fish",
-          "scrapedAt": "2026-12-21T10:18:19.314Z",
+          "scrapedAt": "2026-12-21T17:46:40.471Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -21021,7 +21021,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=rui%20fish",
-          "scrapedAt": "2026-12-21T10:18:22.038Z",
+          "scrapedAt": "2026-12-21T17:46:43.077Z",
           "stale": false
         },
         "meenabazar": {
@@ -21030,14 +21030,14 @@
           "price": null,
           "inStock": false,
           "url": "https://meenabazaronline.com/search/rui%20fish",
-          "scrapedAt": "2026-12-21T10:18:36.282Z",
+          "scrapedAt": "2026-12-21T17:46:56.912Z",
           "error": "product-cards: no price found",
           "stale": true
         }
       }
     },
     "pangas-fish-1kg": {
-      "lastSyncedAt": "2026-12-21T10:18:51.839Z",
+      "lastSyncedAt": "2026-12-21T17:47:11.754Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -21045,7 +21045,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/pangas%20fish",
-          "scrapedAt": "2026-12-21T10:18:36.283Z",
+          "scrapedAt": "2026-12-21T17:46:56.913Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -21056,7 +21056,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=pangas%20fish",
-          "scrapedAt": "2026-12-21T10:18:38.955Z",
+          "scrapedAt": "2026-12-21T17:46:59.490Z",
           "stale": false
         },
         "meenabazar": {
@@ -21065,14 +21065,14 @@
           "price": null,
           "inStock": false,
           "url": "https://meenabazaronline.com/search/pangas%20fish",
-          "scrapedAt": "2026-12-21T10:18:51.839Z",
+          "scrapedAt": "2026-12-21T17:47:11.754Z",
           "error": "product-cards: no price found",
           "stale": true
         }
       }
     },
     "tilapia-fish-1kg": {
-      "lastSyncedAt": "2026-12-21T10:19:06.766Z",
+      "lastSyncedAt": "2026-12-21T17:47:27.223Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -21080,7 +21080,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/tilapia%20fish",
-          "scrapedAt": "2026-12-21T10:18:51.840Z",
+          "scrapedAt": "2026-12-21T17:47:11.755Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -21090,7 +21090,7 @@
           "price": null,
           "inStock": false,
           "url": "https://www.shwapno.com/search?q=tilapia%20fish",
-          "scrapedAt": "2026-12-21T10:18:54.527Z",
+          "scrapedAt": "2026-12-21T17:47:14.350Z",
           "error": "product-cards: no price found",
           "stale": true
         },
@@ -21100,14 +21100,14 @@
           "price": null,
           "inStock": false,
           "url": "https://meenabazaronline.com/search/tilapia%20fish",
-          "scrapedAt": "2026-12-21T10:19:06.766Z",
+          "scrapedAt": "2026-12-21T17:47:27.222Z",
           "error": "product-cards: no price found",
           "stale": true
         }
       }
     },
     "ilish-fish-1kg": {
-      "lastSyncedAt": "2026-12-21T10:19:26.941Z",
+      "lastSyncedAt": "2026-12-21T17:47:46.414Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -21115,7 +21115,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/ilish%20fish",
-          "scrapedAt": "2026-12-21T10:19:06.766Z",
+          "scrapedAt": "2026-12-21T17:47:27.223Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -21126,7 +21126,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=hilsha%20fish",
-          "scrapedAt": "2026-12-21T10:19:10.998Z",
+          "scrapedAt": "2026-12-21T17:47:32.116Z",
           "stale": false
         },
         "meenabazar": {
@@ -21135,14 +21135,14 @@
           "price": null,
           "inStock": false,
           "url": "https://meenabazaronline.com/search/ilish%20fish",
-          "scrapedAt": "2026-12-21T10:19:26.941Z",
+          "scrapedAt": "2026-12-21T17:47:46.413Z",
           "error": "product-cards: no price found",
           "stale": true
         }
       }
     },
     "mutton-khashi-1kg": {
-      "lastSyncedAt": "2026-12-21T10:19:42.599Z",
+      "lastSyncedAt": "2026-12-21T17:48:00.918Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -21150,7 +21150,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/mutton",
-          "scrapedAt": "2026-12-21T10:19:26.942Z",
+          "scrapedAt": "2026-12-21T17:47:46.414Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -21161,7 +21161,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=mutton",
-          "scrapedAt": "2026-12-21T10:19:29.643Z",
+          "scrapedAt": "2026-12-21T17:47:49.063Z",
           "stale": false
         },
         "meenabazar": {
@@ -21171,13 +21171,13 @@
           "claimedMrp": null,
           "inStock": false,
           "url": "https://meenabazaronline.com/product/MuttonBackLeg",
-          "scrapedAt": "2026-12-21T10:19:41.072Z",
+          "scrapedAt": "2026-12-21T17:47:59.373Z",
           "stale": false
         }
       }
     },
     "duck-eggs-12pcs": {
-      "lastSyncedAt": "2026-12-21T10:20:01.007Z",
+      "lastSyncedAt": "2026-12-21T17:48:17.467Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -21185,7 +21185,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/duck%20egg",
-          "scrapedAt": "2026-12-21T10:19:42.599Z",
+          "scrapedAt": "2026-12-21T17:48:00.919Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -21195,7 +21195,7 @@
           "price": null,
           "inStock": false,
           "url": "https://www.shwapno.com/search?q=duck%20egg",
-          "scrapedAt": "2026-12-21T10:19:45.253Z",
+          "scrapedAt": "2026-12-21T17:48:03.517Z",
           "error": "product-cards: no price found",
           "stale": true
         },
@@ -21205,14 +21205,14 @@
           "price": null,
           "inStock": false,
           "url": "https://meenabazaronline.com/search/duck%20egg",
-          "scrapedAt": "2026-12-21T10:20:01.006Z",
+          "scrapedAt": "2026-12-21T17:48:17.467Z",
           "error": "product-cards: no price found",
           "stale": true
         }
       }
     },
     "condensed-milk-397g": {
-      "lastSyncedAt": "2026-12-21T10:20:23.147Z",
+      "lastSyncedAt": "2026-12-21T17:48:36.270Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -21220,7 +21220,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/condensed%20milk",
-          "scrapedAt": "2026-12-21T10:20:01.007Z",
+          "scrapedAt": "2026-12-21T17:48:17.468Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -21231,7 +21231,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=condensed%20milk",
-          "scrapedAt": "2026-12-21T10:20:03.815Z",
+          "scrapedAt": "2026-12-21T17:48:20.102Z",
           "stale": false
         },
         "meenabazar": {
@@ -21241,13 +21241,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/DanishCondensedMilk397gm",
-          "scrapedAt": "2026-12-21T10:20:20.230Z",
+          "scrapedAt": "2026-12-21T17:48:33.596Z",
           "stale": false
         }
       }
     },
     "aarong-butter-200g": {
-      "lastSyncedAt": "2026-12-21T10:20:40.315Z",
+      "lastSyncedAt": "2026-12-21T17:48:52.842Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -21255,7 +21255,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/aarong%20butter",
-          "scrapedAt": "2026-12-21T10:20:23.148Z",
+          "scrapedAt": "2026-12-21T17:48:36.270Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -21266,7 +21266,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=aarong%20butter",
-          "scrapedAt": "2026-12-21T10:20:25.820Z",
+          "scrapedAt": "2026-12-21T17:48:39.091Z",
           "stale": false
         },
         "meenabazar": {
@@ -21276,13 +21276,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/AarongButter200gm",
-          "scrapedAt": "2026-12-21T10:20:37.383Z",
+          "scrapedAt": "2026-12-21T17:48:50.721Z",
           "stale": false
         }
       }
     },
     "maggi-noodles-8pack": {
-      "lastSyncedAt": "2026-12-21T10:20:56.383Z",
+      "lastSyncedAt": "2026-12-21T17:49:08.228Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -21290,7 +21290,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/maggi%20noodles",
-          "scrapedAt": "2026-12-21T10:20:40.315Z",
+          "scrapedAt": "2026-12-21T17:48:52.842Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -21301,7 +21301,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=maggi%20noodles",
-          "scrapedAt": "2026-12-21T10:20:43.132Z",
+          "scrapedAt": "2026-12-21T17:48:55.617Z",
           "stale": false
         },
         "meenabazar": {
@@ -21310,14 +21310,14 @@
           "price": null,
           "inStock": false,
           "url": "https://meenabazaronline.com/search/maggi%20noodles",
-          "scrapedAt": "2026-12-21T10:20:56.382Z",
+          "scrapedAt": "2026-12-21T17:49:08.228Z",
           "error": "product-cards: no price found",
           "stale": true
         }
       }
     },
     "nescafe-coffee-100g": {
-      "lastSyncedAt": "2026-12-21T10:21:11.301Z",
+      "lastSyncedAt": "2026-12-21T17:49:22.701Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -21325,7 +21325,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/nescafe%20coffee",
-          "scrapedAt": "2026-12-21T10:20:56.383Z",
+          "scrapedAt": "2026-12-21T17:49:08.229Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -21335,7 +21335,7 @@
           "price": null,
           "inStock": false,
           "url": "https://www.shwapno.com/search?q=nescafe%20coffee",
-          "scrapedAt": "2026-12-21T10:20:59.168Z",
+          "scrapedAt": "2026-12-21T17:49:10.869Z",
           "error": "product-cards: no price found",
           "stale": true
         },
@@ -21346,13 +21346,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/NescafeGoldBlendCoffeeJar100gmLc",
-          "scrapedAt": "2026-12-21T10:21:08.950Z",
+          "scrapedAt": "2026-12-21T17:49:20.457Z",
           "stale": false
         }
       }
     },
     "energy-biscuit-pack": {
-      "lastSyncedAt": "2026-12-21T10:21:29.609Z",
+      "lastSyncedAt": "2026-12-21T17:49:39.849Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -21360,7 +21360,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/olympic%20energy%20biscuit",
-          "scrapedAt": "2026-12-21T10:21:11.301Z",
+          "scrapedAt": "2026-12-21T17:49:22.701Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -21370,7 +21370,7 @@
           "price": null,
           "inStock": false,
           "url": "https://www.shwapno.com/search?q=olympic%20energy%20biscuit",
-          "scrapedAt": "2026-12-21T10:21:14.048Z",
+          "scrapedAt": "2026-12-21T17:49:25.434Z",
           "error": "product-cards: no price found",
           "stale": true
         },
@@ -21380,14 +21380,14 @@
           "price": null,
           "inStock": false,
           "url": "https://meenabazaronline.com/search/olympic%20energy%20biscuit",
-          "scrapedAt": "2026-12-21T10:21:29.608Z",
+          "scrapedAt": "2026-12-21T17:49:39.848Z",
           "error": "product-cards: no price found",
           "stale": true
         }
       }
     },
     "harpic-toilet-500ml": {
-      "lastSyncedAt": "2026-12-21T10:21:48.109Z",
+      "lastSyncedAt": "2026-12-21T17:49:56.119Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -21395,7 +21395,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/harpic%20toilet%20cleaner",
-          "scrapedAt": "2026-12-21T10:21:29.609Z",
+          "scrapedAt": "2026-12-21T17:49:39.849Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -21406,7 +21406,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=harpic%20toilet%20cleaner",
-          "scrapedAt": "2026-12-21T10:21:33.019Z",
+          "scrapedAt": "2026-12-21T17:49:42.485Z",
           "stale": false
         },
         "meenabazar": {
@@ -21416,13 +21416,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/Harpic-Power-Plus1010-Orig-Liq-Toi-Cle500m",
-          "scrapedAt": "2026-12-21T10:21:45.592Z",
+          "scrapedAt": "2026-12-21T17:49:53.964Z",
           "stale": false
         }
       }
     },
     "savlon-antiseptic-500ml": {
-      "lastSyncedAt": "2026-12-21T10:22:04.434Z",
+      "lastSyncedAt": "2026-12-21T17:50:11.375Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -21430,7 +21430,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/savlon%20antiseptic%20liquid",
-          "scrapedAt": "2026-12-21T10:21:48.109Z",
+          "scrapedAt": "2026-12-21T17:49:56.119Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -21441,7 +21441,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=savlon%20antiseptic%20liquid",
-          "scrapedAt": "2026-12-21T10:21:50.835Z",
+          "scrapedAt": "2026-12-21T17:49:59.105Z",
           "stale": false
         },
         "meenabazar": {
@@ -21451,13 +21451,13 @@
           "claimedMrp": 320,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/SavlonFaceMask50p",
-          "scrapedAt": "2026-12-21T10:22:01.825Z",
+          "scrapedAt": "2026-12-21T17:50:09.062Z",
           "stale": false
         }
       }
     },
     "lifebuoy-soap-3pack": {
-      "lastSyncedAt": "2026-12-21T10:22:22.149Z",
+      "lastSyncedAt": "2026-12-21T17:50:27.214Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -21465,7 +21465,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/lifebuoy%20soap",
-          "scrapedAt": "2026-12-21T10:22:04.434Z",
+          "scrapedAt": "2026-12-21T17:50:11.375Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -21475,7 +21475,7 @@
           "price": null,
           "inStock": false,
           "url": "https://www.shwapno.com/search?q=lifebuoy%20soap",
-          "scrapedAt": "2026-12-21T10:22:07.227Z",
+          "scrapedAt": "2026-12-21T17:50:14.130Z",
           "error": "product-cards: no price found",
           "stale": true
         },
@@ -21485,14 +21485,14 @@
           "price": null,
           "inStock": false,
           "url": "https://meenabazaronline.com/search/lifebuoy%20soap",
-          "scrapedAt": "2026-12-21T10:22:22.149Z",
+          "scrapedAt": "2026-12-21T17:50:27.214Z",
           "error": "product-cards: no price found",
           "stale": true
         }
       }
     },
     "pepsodent-200g": {
-      "lastSyncedAt": "2026-12-21T10:22:41.467Z",
+      "lastSyncedAt": "2026-12-21T17:50:44.885Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -21500,7 +21500,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/pepsodent%20toothpaste",
-          "scrapedAt": "2026-12-21T10:22:22.149Z",
+          "scrapedAt": "2026-12-21T17:50:27.214Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -21510,7 +21510,7 @@
           "price": null,
           "inStock": false,
           "url": "https://www.shwapno.com/search?q=pepsodent%20toothpaste",
-          "scrapedAt": "2026-12-21T10:22:24.875Z",
+          "scrapedAt": "2026-12-21T17:50:29.911Z",
           "error": "product-cards: no price found",
           "stale": true
         },
@@ -21521,13 +21521,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/PepsodentMaxCavityProtectToothPaste200g",
-          "scrapedAt": "2026-12-21T10:22:39.078Z",
+          "scrapedAt": "2026-12-21T17:50:42.769Z",
           "stale": false
         }
       }
     },
     "bashundhara-tissue-box": {
-      "lastSyncedAt": "2026-12-21T10:22:53.308Z",
+      "lastSyncedAt": "2026-12-21T17:50:56.989Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -21535,7 +21535,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/bashundhara%20facial%20tissue",
-          "scrapedAt": "2026-12-21T10:22:41.467Z",
+          "scrapedAt": "2026-12-21T17:50:44.885Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -21546,7 +21546,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=bashundhara%20facial%20tissue",
-          "scrapedAt": "2026-12-21T10:22:44.183Z",
+          "scrapedAt": "2026-12-21T17:50:47.506Z",
           "stale": false
         },
         "meenabazar": {
@@ -21556,13 +21556,13 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/BashundharaFacialTissuePerfumed120x2",
-          "scrapedAt": "2026-12-21T10:22:51.602Z",
+          "scrapedAt": "2026-12-21T17:50:54.826Z",
           "stale": false
         }
       }
     },
     "aci-aerosol-475ml": {
-      "lastSyncedAt": "2026-12-21T10:23:12.014Z",
+      "lastSyncedAt": "2026-12-21T17:51:15.865Z",
       "stores": {
         "chaldal": {
           "storeId": "chaldal",
@@ -21570,7 +21570,7 @@
           "price": null,
           "inStock": true,
           "url": "https://chaldal.com/search/aci%20aerosol",
-          "scrapedAt": "2026-12-21T10:22:53.308Z",
+          "scrapedAt": "2026-12-21T17:50:56.989Z",
           "error": "skipped: store unreachable",
           "stale": true
         },
@@ -21581,7 +21581,7 @@
           "claimedMrp": null,
           "inStock": true,
           "url": "https://www.shwapno.com/search?q=aci%20aerosol",
-          "scrapedAt": "2026-12-21T10:22:56.032Z",
+          "scrapedAt": "2026-12-21T17:51:02.210Z",
           "stale": false
         },
         "meenabazar": {
@@ -21591,11 +21591,11 @@
           "claimedMrp": 450,
           "inStock": true,
           "url": "https://meenabazaronline.com/product/AciAerosolInsectSpray475ml",
-          "scrapedAt": "2026-12-21T10:23:09.019Z",
+          "scrapedAt": "2026-12-21T17:51:14.187Z",
           "stale": false
         }
       }
     }
   },
-  "lastSyncAt": "2026-12-21T10:23:12.041Z"
+  "lastSyncAt": "2026-12-21T17:51:15.885Z"
 }
